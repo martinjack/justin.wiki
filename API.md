@@ -1,4 +1,4 @@
-# Justin API
+![api](https://github.com/martinjack/justin/blob/master/doc/api.png "API")
 
 Wiki описывает все методы, аргументы для работы с Justin API. Класс **Justin**
 
