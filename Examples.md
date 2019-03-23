@@ -34,7 +34,7 @@ print_r(
 
 );
 ```
-### in
+### limit
 ```php
 include_once 'vendor/autoload.php';
 
