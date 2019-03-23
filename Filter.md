@@ -27,7 +27,7 @@
 function filter($data);
 ```
 * return `object`
-* `$data`:
+* `$data`: Массив фильтра
 ### Указываем лимит ответа данных. [Перейти к примеру]()
 #### limit
 ```php
