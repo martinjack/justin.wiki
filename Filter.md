@@ -5,7 +5,6 @@ Wiki описывает все методы, аргументы для рабо�
 Фильтр («filter») - это специальная структура, которая используется при запросах для выборки записей, соответствующих указанному шаблона.
 
 ## Методы
-
 * [filter](https://github.com/martinjack/justin/wiki/Filter#filter)
 * [limit](https://github.com/martinjack/justin/wiki/Filter#limit)
 * [name](https://github.com/martinjack/justin/wiki/Filter#name)
