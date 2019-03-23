@@ -2,6 +2,8 @@
 
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Order**
 
+## [Перейти к примеру]()
+
 ## Методы
 * [orderVersion](https://github.com/martinjack/justin/wiki/Order#orderversion)
 * [create](https://github.com/martinjack/justin/wiki/Order#create)
@@ -33,28 +35,28 @@
 * [orderPay](https://github.com/martinjack/justin/wiki/Order#orderpay)
 * [comment](https://github.com/martinjack/justin/wiki/Order#comment)
 
-### Указываем версию API. [Перейти к примеру]()
+### Указываем версию API.
 #### orderVersion
 ```php
 function orderVersion($version = 'v1');
 ```
 * return `object`
 * `$version`: Версия API. По умолчанию: v1
-### Создание заказа на доставку. [Перейти к примеру]()
+### Создание заказа на доставку.
 #### create
 ```php
 function create($data = []);
 ```
 * return `object`
 * `$data`: Массив данных
-### Указываем уникальный номер заказа. [Перейти к примеру]()
+### Указываем уникальный номер заказа.
 #### setNumber
 ```php
 function setNumber($number);
 ```
 * return `object`
 * `$number`: Уникальный номер
-### Указываем дату оформления заказа. [Перейти к примеру]()
+### Указываем дату оформления заказа.
 #### setDate
 ```php
 function setDate($format = false);
@@ -68,105 +70,105 @@ function senderCityID($cityID)
 ```
 * return `object`
 * `$cityID`: ИД города
-### Указываем название или ФИО отправителя. [Перейти к примеру]()
+### Указываем название или ФИО отправителя.
 #### sender
 ```php
 function sender($val);
 ```
 * return `object`
 * `$val`: Название или ФИО
-### Указываем ФИО отправителя. [Перейти к примеру]()
+### Указываем ФИО отправителя.
 #### senderContact
 ```php
 function senderContact($contact);
 ```
 * return `object`
 * `$contact`: ФИО 
-### Указываем телефон отправителя. [Перейти к примеру]()
+### Указываем телефон отправителя.
 #### senderPhone
 ```php
 function senderPhone($phone);
 ```
 * return `object`
 * `$phone`: Номер телефона
-### Указываем номер отделения отправителя. [Перейти к примеру]()
+### Указываем номер отделения отправителя.
 #### senderBranchID
 ```php
 function senderBranchID($id);
 ```
 * return `object`
 * `$id`: Номер отделения
-### Указываем название или ФИО получателя. [Перейти к примеру]()
+### Указываем название или ФИО получателя.
 #### receiver
 ```php
 function receiver($val);
 ```
 * return `object`
 * `$val`: Название или ФИО
-### Указываем ФИО контакта получателя. [Перейти к примеру]()
+### Указываем ФИО контакта получателя.
 #### receiverContact
 ```php
 function receiverContact($val);
 ```
 * return `object`
 * `$val`: ФИО
-### Указываем телефон получателя. [Перейти к примеру]()
+### Указываем телефон получателя.
 #### receiverPhone
 ```php
 function receiverPhone($phone);
 ```
 * return `object`
 * `$phone`: Номер телефона
-### Указываем номер отделения получателя. [Перейти к примеру]()
+### Указываем номер отделения получателя.
 #### receiverBranchID
 ```php
 function receiverBranchID($id)
 ```
 * return `object`
 * `$id`: Номер отделения
-### Указываем адрес получателя заказа. [Перейти к примеру]()
+### Указываем адрес получателя заказа.
 #### addressReceipt
 ```php
 function addressReceipt($address);
 ```
 * return `object`
 * `$address`: Адрес получателя
-### Указываем, необходимость забрать заказ у отправителя. [Перейти к примеру]()
+### Указываем, необходимость забрать заказ у отправителя.
 #### requirePickup
 ```php
 function requirePickup($pickup = false);
 ```
 * return `object`
 * `$pickup`: Забрать заказ. По умолчанию: false
-### Указываем количество грузовых мест. [Перейти к примеру]()
+### Указываем количество грузовых мест.
 #### countPlace
 ```php
 function countPlace($count);
 ```
 * return `object`
 * `$count`: Количество мест
-### Указываем вес груза. [Перейти к примеру]()
+### Указываем вес груза.
 #### weight
 ```php
 function weight($weight);
 ```
 * return `object`
 * `$weight`: Вес
-### Указываем объем груза. [Перейти к примеру]()
+### Указываем объем груза.
 #### volume
 ```php
 function volume($volume);
 ```
 * return `object`
 * `$volume`: Объем
-### Указываем стоимость заказа, что декларируется. [Перейти к примеру]()
+### Указываем стоимость заказа, что декларируется.
 #### costDeclared
 ```php
 function costDeclared($cost);
 ```
 * return `object`
 * `$cost`: Стоимость заказа
-### Указываем сумму за доставку заказа (грн). [Перейти к примеру]()
+### Указываем сумму за доставку заказа (грн).
 #### deliveryAmount
 ##### deliveryPay(true) - Расчет будет производится по тарифам
 ```php
@@ -174,35 +176,35 @@ function deliveryAmount($amount = 0);
 ```
 * return `object`
 * `$amount`: Сумма за доставку заказа. По умолчанию: 0
-### Указываем, будет ли оплата за доставку заказа. [Перейти к примеру]()
+### Указываем, будет ли оплата за доставку заказа.
 #### deliveryPay
 ```php
 function deliveryPay($pay = false);
 ```
 * return `object`
 * `$pay`: Оплата доставки. По умолчанию: 0
-### Указываем, кто плательщик за доставку заказа. [Перейти к примеру]()
+### Указываем, кто плательщик за доставку заказа.
 #### deliveryPayer
 ```php
 function deliveryPayer($payer = 0);
 ```
 * return `object`
 * `$payer`: Плательщик. 0 - Отправитель, 1 - Получатель. По умолчанию: 0
-### Указываем, необходимость доставки заказа. [Перейти к примеру]()
+### Указываем, необходимость доставки заказа.
 #### requireDelivery
 ```php
 function requireDelivery($delivery = false);
 ```
 * return `object`
 * `$delivery`: Доставка заказа. По умолчанию: false
-### Указываем, будет ли оплата комиссии за заказ. [Перейти к примеру]()
+### Указываем, будет ли оплата комиссии за заказ.
 #### redeliveryPay
 ```php
 function redeliveryPay($pay = false);
 ```
 * return `object`
 * `$pay`: Оплата комиссии. По умолчанию: false
-### Указываем сумму комиссии за доставка заказа (грн). [Перейти к примеру]()
+### Указываем сумму комиссии за доставка заказа (грн).
 #### redeliveryAmount
 ##### redeliveryPay(true) - Расчет будет производится по тарифам
 ```php
@@ -210,28 +212,28 @@ function redeliveryAmount($amount);
 ```
 * return `object`
 * `$amount`: Сумма комисиии. 
-### Указываем, кто плательщик комиссии. [Перейти к примеру]()
+### Указываем, кто плательщик комиссии.
 #### redeliveryPayer
 ```php
 function redeliveryPayer($payer = 0);
 ```
 * return `object`
 * `$payer`: Плательщик. 0 - Отправитель, 1 - Получатель. По умолчанию: 0
-### Указываем сумму платежа за заказ (грн). [Перейти к примеру]()
+### Указываем сумму платежа за заказ (грн).
 #### orderAmount
 ```php
 function orderAmount($amount);
 ```
 * return `object`
 * `$amount`: Сумма платежа
-### Указываем, что необходимо оплатить за заказ (грн). [Перейти к примеру]()
+### Указываем, что необходимо оплатить за заказ (грн).
 #### orderPay
 ```php
 function orderPay($pay = false);
 ```
 * return `object`
 * `$pay`: Оплата заказа. По умолчанию: false
-### Указываем описание заказа. [Перейти к примеру]()
+### Указываем описание заказа.
 #### comment
 ```php
 function comment($val);
