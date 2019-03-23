@@ -3,35 +3,35 @@
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Order**
 
 ## Методы
-* [orderVersion]()
-* [create]()
-* [setNumber]()
-* [setDate]()
-* [senderCityID]()
-* [sender]()
-* [senderContact]()
-* [senderPhone]()
-* [senderBranchID]()
-* [receiver]()
-* [receiverContact]()
-* [receiverPhone]()
-* [receiverBranchID]()
-* [addressReceipt]()
-* [requirePickup]()
-* [countPlace]()
-* [weight]()
-* [volume]()
-* [costDeclared]()
-* [develiryAmount]()
-* [deliveryPay]()
-* [deliveryPayer]()
-* [requireDelivery]()
-* [redeliveryAmount]()
-* [redeliveryPay]()
-* [redeliveryPayer]()
-* [orderAmount]()
-* [orderPay]()
-* [comment]()
+* [orderVersion](https://github.com/martinjack/justin/wiki/Order#orderversion)
+* [create](https://github.com/martinjack/justin/wiki/Order#create)
+* [setNumber](https://github.com/martinjack/justin/wiki/Order#setnumber)
+* [setDate](https://github.com/martinjack/justin/wiki/Order#setdate)
+* [senderCityID](https://github.com/martinjack/justin/wiki/Order#sendercityid)
+* [sender](https://github.com/martinjack/justin/wiki/Order#sender)
+* [senderContact](https://github.com/martinjack/justin/wiki/Order#sendercontact)
+* [senderPhone](https://github.com/martinjack/justin/wiki/Order#senderphone)
+* [senderBranchID](https://github.com/martinjack/justin/wiki/Order#senderbranchid)
+* [receiver](https://github.com/martinjack/justin/wiki/Order#receiver)
+* [receiverContact](https://github.com/martinjack/justin/wiki/Order#receivercontact)
+* [receiverPhone](https://github.com/martinjack/justin/wiki/Order#receiverphone)
+* [receiverBranchID](https://github.com/martinjack/justin/wiki/Order#receiverbranchid)
+* [addressReceipt](https://github.com/martinjack/justin/wiki/Order#addressreceipt)
+* [requirePickup](https://github.com/martinjack/justin/wiki/Order#requirePickup)
+* [countPlace](https://github.com/martinjack/justin/wiki/Order#countplace)
+* [weight](https://github.com/martinjack/justin/wiki/Order#weight)
+* [volume](https://github.com/martinjack/justin/wiki/Order#volume)
+* [costDeclared](https://github.com/martinjack/justin/wiki/Order#costdeclared)
+* [develiryAmount](https://github.com/martinjack/justin/wiki/Order#deliveryamount)
+* [deliveryPay](https://github.com/martinjack/justin/wiki/Order#deliveryPay)
+* [deliveryPayer](https://github.com/martinjack/justin/wiki/Order#deliverypayer)
+* [requireDelivery](https://github.com/martinjack/justin/wiki/Order#requiredelivery)
+* [redeliveryAmount](https://github.com/martinjack/justin/wiki/Order#redeliveryAmount)
+* [redeliveryPay](https://github.com/martinjack/justin/wiki/Order#redeliverypay)
+* [redeliveryPayer](https://github.com/martinjack/justin/wiki/Order#redeliverypayer)
+* [orderAmount](https://github.com/martinjack/justin/wiki/Order#orderamount)
+* [orderPay](https://github.com/martinjack/justin/wiki/Order#orderpay)
+* [comment](https://github.com/martinjack/justin/wiki/Order#comment)
 
 ### Указываем версию API. [Перейти к примеру]()
 #### orderVersion
@@ -131,8 +131,8 @@ function addressReceipt($address);
 ```
 * return `object`
 * `$address`: Адрес получателя
-###
-#### Указываем, необходимость забрать заказ у отправителя. [Перейти к примеру]()
+### Указываем, необходимость забрать заказ у отправителя. [Перейти к примеру]()
+#### requirePickup
 ```php
 function requirePickup($pickup = false);
 ```
@@ -173,6 +173,13 @@ function deliveryAmount($amount = 0);
 ```
 * return `object`
 * `$amount`: Сумма за доставку заказа. По умолчанию: 0
+### Указываем, будет ли оплата за доставку заказа. [Перейти к примеру]()
+#### deliveryPay
+```php
+function deliveryPay($pay = false);
+```
+* return `object`
+* `$pay`: Оплата доставки. По умолчанию: 0
 ### Указываем, кто плательщик за доставку заказа. [Перейти к примеру]()
 #### deliveryPayer
 ```php
@@ -194,6 +201,13 @@ function redeliveryPay($pay = false);
 ```
 * return `object`
 * `$pay`: Оплата комиссии. По умолчанию: false
+### Указываем сумму комиссии за доставка заказа (грн)
+#### redeliveryAmount
+```php
+function redeliveryAmount($amount);
+```
+* return `object`
+* `$amount`: Сумма комисиии
 ### Указываем, кто плательщик комиссии. [Перейти к примеру]()
 #### redeliveryPayer
 ```php
