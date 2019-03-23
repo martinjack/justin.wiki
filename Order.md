@@ -47,7 +47,7 @@ function create($data = []);
 ```
 * return `object`
 * `$data`: Массив данных
-### Указываем уникальный номер заказа
+### Указываем уникальный номер заказа. [Перейти к примеру]()
 #### setNumber
 ```php
 function setNumber($number);
@@ -124,7 +124,7 @@ function receiverBranchID($id)
 ```
 * return `object`
 * `$id`: Номер отделения
-### Указываем адрес получателя заказа
+### Указываем адрес получателя заказа. [Перейти к примеру]()
 #### addressReceipt
 ```php
 function addressReceipt($address);
@@ -168,6 +168,7 @@ function costDeclared($cost);
 * `$cost`: Стоимость заказа
 ### Указываем сумму за доставку заказа (грн). [Перейти к примеру]()
 #### deliveryAmount
+##### deliveryPay(true) - Расчет будет производится по тарифам
 ```php
 function deliveryAmount($amount = 0);
 ```
@@ -201,13 +202,14 @@ function redeliveryPay($pay = false);
 ```
 * return `object`
 * `$pay`: Оплата комиссии. По умолчанию: false
-### Указываем сумму комиссии за доставка заказа (грн)
+### Указываем сумму комиссии за доставка заказа (грн). [Перейти к примеру]()
 #### redeliveryAmount
+##### redeliveryPay(true) - Расчет будет производится по тарифам
 ```php
 function redeliveryAmount($amount);
 ```
 * return `object`
-* `$amount`: Сумма комисиии
+* `$amount`: Сумма комисиии. 
 ### Указываем, кто плательщик комиссии. [Перейти к примеру]()
 #### redeliveryPayer
 ```php
