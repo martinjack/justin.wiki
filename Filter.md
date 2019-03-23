@@ -1,4 +1,4 @@
-![filter]( "FILTER")
+![filter](https://github.com/martinjack/justin/blob/master/doc/filter.png "FILTER")
 
 Wiki описывает все методы, аргументы для работы с Justin API. Класс **Filter**
 
