@@ -10,7 +10,7 @@ Wiki описывает все методы, аргументы для рабо�
 * [limit](https://github.com/martinjack/justin/wiki/Filter#limit)
 * [name](https://github.com/martinjack/justin/wiki/Filter#name)
 * [leftValue](https://github.com/martinjack/justin/wiki/Filter#leftvalue)
-* [rightValue](https://github.com/martinjack/justin/wiki/Filter#rightvaluehttps://github.com/martinjack/justin/wiki/Filter#equal)
+* [rightValue](https://github.com/martinjack/justin/wiki/Filter#right)
 * [equal](https://github.com/martinjack/justin/wiki/Filter#not)
 * [not](https://github.com/martinjack/justin/wiki/Filter#not)
 * [less](https://github.com/martinjack/justin/wiki/Filter#less)
