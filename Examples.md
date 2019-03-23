@@ -1,1 +1,3 @@
+![examples]( "EXAMPLES")
+
 # Примеры
