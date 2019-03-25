@@ -318,7 +318,7 @@ function getAgent();
 function getPayCard();
 ```
 * return `boolean | array | null`
-### Получить возможность оплати при получении отправленния
+### Получить возможность оплати при получении отправления
 #### getAcceptPay
 ```php
 function getAcceptPay();
