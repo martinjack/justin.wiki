@@ -1043,6 +1043,189 @@ print_r(
 
 );
 ```
+### orderNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->orderNumber()
+
+);
+```
+### orderDescr
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->orderDescr()
+
+);
+```
+### date
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->date()
+
+);
+```
+### time
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->time()
+
+);
+```
+### dateAdded
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->dateAdded()
+
+);
+```
+### status
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->status()
+
+);
+```
+### deparNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->deparNumber()
+
+);
+```
+### deparAddress
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->currentStatus('ИД заказа')->fields()->deparAddress()
+
+);
+```
+### address
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->getBranch('220')->fields()->address()
+
+);
+```
+### getLocality
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->getBranch('220')->fields()->getLocality()
+
+);
+```
+### format
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->getBranch('220')->fields()->format()
+
+);
+```
+### scheduDescr
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->getBranch('220')->fields()->scheduDescr()
+
+);
+```
+### distance
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+print_r(
+
+    $justin->getNeartDepartment('Київ,Шевченка,30')->fields()->distance()
+
+);
+```
 
 # Filter
 
