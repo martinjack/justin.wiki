@@ -29,7 +29,7 @@
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
 * [createSticker](https://github.com/martinjack/justin/wiki/API#createsticker)
 
-### Настройка подключения
+### Настройка подключения.
 #### __construct
 ```php
 function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'UTC');
