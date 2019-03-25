@@ -3,7 +3,7 @@
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Justin**
 
 ## Методы
-* [__construct]()
+* [__construct](https://github.com/martinjack/justin/wiki/API#__construct)
 * [setSandbox](https://github.com/martinjack/justin/wiki/API#setsandbox)
 * [setVersion](https://github.com/martinjack/justin/wiki/API#setversion)
 * [setLanguage](https://github.com/martinjack/justin/wiki/API#setlanguage)
