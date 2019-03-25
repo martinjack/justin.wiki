@@ -1011,22 +1011,6 @@ print_r(
     $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getADepartment()
 );
 ```
-### number
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Order;
-
-$order = new Order('RU', true);
-
-$order = ...
-
-print_r(
-
-    $order->fields()->number()
-
-);
-```
 ### ttn
 ```php
 include_once 'vendor/autoload.php';
@@ -1043,6 +1027,23 @@ print_r(
 
 );
 ```
+### number
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Order;
+
+$order = new Order('RU', true);
+
+$order = ...
+
+print_r(
+
+    $order->fields()->number()
+
+);
+```
+
 # Filter
 
 ### filter
