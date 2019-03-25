@@ -3,67 +3,66 @@
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Data**
 
 ## Методы
-* [__construct]()
-* [getRaw]()
-* [getData]()
-* [getStatus]()
-* [getResult]()
-* [getError]()
-* [getErrors]()
-* [getMessage]()
-* [totalRecords]()
-* [fields]()
-* [first]()
-* [last]()
-* [owner]()
-* [region]()
-* [city]()
-* [locality]()
-* [knot]()
-* [direction]()
-* [depart]()
-* [typeDepart]()
-* [areaDepart]()
-* [areaRegion]()
-* [street]()
-* [counterpart]()
-* [order]()
-* [statusOrder]()
-* [senderID]()
-* [getUUID]()
-* [getCode]()
-* [getDescr]()
-* [getSCOATOU]()
-* [getRegionSCOATOU]()
-* [getCitySCOATOU]()
-* [getLocalitySCOATOU]()
-* [getAreaRegionSCOATOU]()
-* [getType]()
-* [getBranchID]()
-* [getAddress]()
-* [getPosition]()
-* [getWeightLimit]()
-* [getQuereVisit]()
-* [getAgent]()
-* [getPayCard]()
-* [getAcceptPay]()
-* [getPostmat]()
-* [getCodeHolding]()
-* [getShedulerID]
-* [getID]()
-* [getEnum]()
-* [getValue]()
-* [getDepartNumber]()
-* [getHouseNumber]()
-* [getLogin]()
-* [getStatusDate]()
-* [getOrderNumber]()
-* [getClientNumber]()
-* [getTTN]()
-* [getDDepartment]()
-* [getADepartment]()
-* [ttn]()
-* [number]()
+* [__construct](https://github.com/martinjack/justin/wiki/Data#__construct)
+* [getRaw](https://github.com/martinjack/justin/wiki/Data#getraw)
+* [getData](https://github.com/martinjack/justin/wiki/Data#getdata)
+* [getStatus](https://github.com/martinjack/justin/wiki/Data#getstatus)
+* [getResult](https://github.com/martinjack/justin/wiki/Data#getresult)
+* [getError](https://github.com/martinjack/justin/wiki/Data#geterror)
+* [getErrors](https://github.com/martinjack/justin/wiki/Data#geterrors)
+* [getMessage](https://github.com/martinjack/justin/wiki/Data#getmessage)
+* [totalRecords](https://github.com/martinjack/justin/wiki/Data#totalrecords)
+* [fields](https://github.com/martinjack/justin/wiki/Data#fields)
+* [first](https://github.com/martinjack/justin/wiki/Data#first)
+* [last](https://github.com/martinjack/justin/wiki/Data#last)
+* [owner](https://github.com/martinjack/justin/wiki/Data#owner)
+* [region](https://github.com/martinjack/justin/wiki/Data#region)
+* [city](https://github.com/martinjack/justin/wiki/Data#city)
+* [locality](https://github.com/martinjack/justin/wiki/Data#locality)
+* [knot](https://github.com/martinjack/justin/wiki/Data#knot)
+* [direction](https://github.com/martinjack/justin/wiki/Data#direction  )
+* [depart](https://github.com/martinjack/justin/wiki/Data#depart)
+* [typeDepart](https://github.com/martinjack/justin/wiki/Data#typedepart)
+* [areaRegion](https://github.com/martinjack/justin/wiki/Data#arearegion)
+* [street](https://github.com/martinjack/justin/wiki/Data#street)
+* [counterpart](https://github.com/martinjack/justin/wiki/Data#counterpart)
+* [order](https://github.com/martinjack/justin/wiki/Data#order)
+* [statusOrder](https://github.com/martinjack/justin/wiki/Data#statusorder)
+* [senderID](https://github.com/martinjack/justin/wiki/Data#senderid)
+* [getUUID](https://github.com/martinjack/justin/wiki/Data#getuuid)
+* [getCode](https://github.com/martinjack/justin/wiki/Data#getcode)
+* [getDescr](https://github.com/martinjack/justin/wiki/Data#getdescr)
+* [getSCOATOU](https://github.com/martinjack/justin/wiki/Data#getscoatou)
+* [getRegionSCOATOU](https://github.com/martinjack/justin/wiki/Data#getregionscoatou)
+* [getCitySCOATOU](https://github.com/martinjack/justin/wiki/Data#getcityscoatou)
+* [getLocalitySCOATOU](https://github.com/martinjack/justin/wiki/Data#getlocalityscoatou)
+* [getAreaRegionSCOATOU](https://github.com/martinjack/justin/wiki/Data#getarearegionscoatou)
+* [getType](https://github.com/martinjack/justin/wiki/Data#gettype)
+* [getBranchID](https://github.com/martinjack/justin/wiki/Data#getbranchid)
+* [getAddress](https://github.com/martinjack/justin/wiki/Data#getaddress)
+* [getPosition](https://github.com/martinjack/justin/wiki/Data#getposition)
+* [getWeightLimit](https://github.com/martinjack/justin/wiki/Data#getweightlimit)
+* [getQuereVisit](https://github.com/martinjack/justin/wiki/Data#getquerevisit)
+* [getAgent](https://github.com/martinjack/justin/wiki/Data#getagent)
+* [getPayCard](https://github.com/martinjack/justin/wiki/Data#getpaycard)
+* [getAcceptPay](https://github.com/martinjack/justin/wiki/Data#getacceptpay)
+* [getPostmat](https://github.com/martinjack/justin/wiki/Data#getpostmat)
+* [getCodeHolding](https://github.com/martinjack/justin/wiki/Data#getcodeholding)
+* [getShedulerID](https://github.com/martinjack/justin/wiki/Data#getshedulerid)
+* [getID](https://github.com/martinjack/justin/wiki/Data#getid)
+* [getEnum](https://github.com/martinjack/justin/wiki/Data#getEnum)
+* [getValue](https://github.com/martinjack/justin/wiki/Data#getValue)
+* [getDepartNumber](https://github.com/martinjack/justin/wiki/Data#getdepartnumber)
+* [getHouseNumber](https://github.com/martinjack/justin/wiki/Data#gethousenumber)
+* [getLogin](https://github.com/martinjack/justin/wiki/Data#getlogin)
+* [getStatusDate](https://github.com/martinjack/justin/wiki/Data#getstatusdate)
+* [getOrderNumber](https://github.com/martinjack/justin/wiki/Data#getordernumber)
+* [getClientNumber](https://github.com/martinjack/justin/wiki/Data#getclientnumber)
+* [getTTN](https://github.com/martinjack/justin/wiki/Data#getttn)
+* [getDDepartment](https://github.com/martinjack/justin/wiki/Data#getddepartment)
+* [getADepartment](https://github.com/martinjack/justin/wiki/Data#getadepartment)
+* [ttn](https://github.com/martinjack/justin/wiki/Data#ttn)
+* [number](https://github.com/martinjack/justin/wiki/Data#number)
 
 ### Считывание данных запроса
 #### __construct
@@ -166,6 +165,12 @@ function locality();
 #### knot
 ```php
 function knot();
+```
+* return `object | null`
+### Получить направление
+#### direction
+```php
+function direction();
 ```
 * return `object | null`
 ### Получить основные данные отделения
@@ -343,8 +348,14 @@ function getShedulerID();
 function getID();
 ```
 * return `string | array | null`
-###
-#### Получить тип точки обработки
+### Получить тип точки обработки
+#### getEnum
+```php
+function getEnum();
+```
+* return `string | array | null`
+### Получить значение
+#### getValue
 ```php
 function getValue();
 ```
