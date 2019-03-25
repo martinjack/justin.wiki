@@ -52,7 +52,22 @@ print_r(
     $justin->listRegions()->getStatus()
 
 );
+```
+### getResult
+```php
+include_once 'vendor/autoload.php';
 
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getResult()
+
+);
 ```
 ### getError
 ```php
@@ -69,7 +84,6 @@ print_r(
     $justin->listRegions()->getError()
 
 );
-
 ```
 ### getErrors
 ```php
@@ -228,6 +242,22 @@ $justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 print_r(
 
     $justin->listDepartments()->fields()->locality()
+
+);
+```
+### knot
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->direction()
 
 );
 ```
