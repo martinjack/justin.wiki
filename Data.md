@@ -63,6 +63,19 @@
 * [getADepartment](https://github.com/martinjack/justin/wiki/Data#getadepartment)
 * [ttn](https://github.com/martinjack/justin/wiki/Data#ttn)
 * [number](https://github.com/martinjack/justin/wiki/Data#number)
+* [orderNumber](https://github.com/martinjack/justin/wiki/Data#orderNumber)
+* [orderDescr](https://github.com/martinjack/justin/wiki/Data#orderDescr)
+* [date](https://github.com/martinjack/justin/wiki/Data#date)
+* [time](https://github.com/martinjack/justin/wiki/Data#time)
+* [dateAdded](https://github.com/martinjack/justin/wiki/Data#dateAdded)
+* [status](https://github.com/martinjack/justin/wiki/Data#status)
+* [deparNumber](https://github.com/martinjack/justin/wiki/Data#deparNumber)
+* [deparAddress](https://github.com/martinjack/justin/wiki/Data#deparAddress)
+* [address](https://github.com/martinjack/justin/wiki/Data#address)
+* [getLocality](https://github.com/martinjack/justin/wiki/Data#getLocality)
+* [format](https://github.com/martinjack/justin/wiki/Data#format)
+* [scheduDescr](https://github.com/martinjack/justin/wiki/Data#scheduDescr)
+* [distance](https://github.com/martinjack/justin/wiki/Data#distance)
 
 ### Считывание данных запроса
 #### __construct
@@ -420,10 +433,88 @@ function getADepartment();
 ```php
 function ttn();
 ```
-* return `string`
-### Получить номер нового заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#number)
+* return `string | null`
+### Получить номер. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#number)
 #### number
 ```php
 function number();
 ```
-* return `string`
+* return `string | null`
+### Получить номер заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#orderNumber)
+#### orderNumber
+```php
+function orderNumber();
+```
+* return `string | null`
+### Получить описание заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#orderDescr)
+#### orderDescr
+```php
+function orderDescr();
+```
+* return `string | null`
+### Получить дату добавления статус. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#date)
+#### date
+```php
+function date();
+```
+* return `string | null`
+### Получить время добавления статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#time)
+#### time
+```php
+function time();
+```
+* return `string | null`
+### Получить дату и время добавления статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#dateAdded)
+#### dateAdded
+```php
+function dateAdded();
+```
+* return `string | null`
+### Получить текущий статус. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#status)
+#### status
+```php
+function status();
+```
+* return `string | null`
+### Получить номер отделения. Если отправление находится на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#deparNumber)
+#### deparNumber
+```php
+function deparNumber();
+```
+* return `string | null`
+### Получить адрес отделения. Если отправление находится на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#deparAddress) 
+#### deparAddress
+```php
+function deparAddress();
+```
+* return `string | null`
+### Получить адрес. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#address)
+#### address
+```php
+function address();
+```
+* return `string | null`
+### Получить название города. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getLicality)
+#### getLicality
+```php
+function getLocality();
+```
+* return `string | null`
+### Получить тип отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#format)
+#### format
+```php
+function format();
+```
+* return `string | null`
+### Получить описание графика отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#scheduDescr)
+#### scheduDescription
+```php
+function scheduDescr();
+```
+* return `string | null`
+### Получить расстояние до отделения на карте (км). [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#distance)
+#### distance
+```php
+function distance();
+```
+* return `string | null`
