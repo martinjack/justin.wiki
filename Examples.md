@@ -966,7 +966,7 @@ print_r(
     $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getClientNumber()
 );
 ```
-###
+### getTTN
 ```php
 include_once 'vendor/autoload.php';
 
