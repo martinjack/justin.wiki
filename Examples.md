@@ -4,6 +4,1015 @@
 
 # Data
 
+### getRaw
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getRaw()
+
+);
+```
+### getData
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getData()
+
+);
+
+```
+### getStatus
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getStatus()
+
+);
+
+```
+### getError
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getError()
+
+);
+
+```
+### getErrors
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getErrors()
+
+);
+```
+### getMessage
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->getMessage()
+
+);
+```
+### totalRecords
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->totalRecords()
+
+);
+```
+### fields
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->fields()
+
+);
+```
+### first
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->fields()->first()
+
+);
+```
+### last
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->fields()->last()
+
+);
+```
+### owner
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->owner()
+
+);
+```
+### region
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->region()
+
+);
+```
+### city
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->city()
+
+);
+```
+### locality
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->locality()
+
+);
+```
+### direction
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartments()->fields()->direction()
+
+);
+```
+### depart
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->depart()
+
+);
+```
+### typeDepart
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->typeDepart()
+
+);
+```
+### areaRegion
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->areaRegion()
+
+);
+```
+### street
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->street()
+
+);
+```
+### counterpart
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->name('login')->equal('Ваш логин')->keySeller()->fields()->counterpart()
+
+);
+```
+### order
+#### Пример 1
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+$justin->setKey('Ваш ключ API');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа
+    ')->getStatusHistoryF()->fields()->order()
+
+);
+```
+#### Пример 2
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа
+    ')->getStatusHistory()->fields()->order()
+
+);
+```
+### statusOrder
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа
+    ')->getStatusHistory()->fields()->statusOrder()
+
+);
+```
+### senderID
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+$justin->setKey('Ваш ключ API');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа
+    ')->getStatusHistoryF()->fields()->senderID()
+
+);
+```
+### getUUID()
+#### Пример 1
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+$justin->setKey('Ваш ключ API');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа
+    ')->getStatusHistoryF()->fields()->senderID()->getUUID()
+
+);
+```
+#### Пример 2
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+print_r(
+
+    $justin->listRegions()->fields()->getUUID()
+
+);
+```
+### getCode
+#### Пример 1
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listCities()->fields()->getCode()
+
+);
+```
+#### Пример 2
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listRegions()->fields()->getCode()
+
+);
+```
+### getDescr
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listCities()->fields()->getDescr()
+
+);
+
+```
+### getSCOATOU
+#### Пример 1
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listRegions()->fields()->getSCOATOU()
+
+);
+```
+#### Пример 2
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getSCOATOU('region')
+    // $justin->listDepartmentsLang()->fields()->getSCOATOU('city')
+    // $justin->listDepartmentsLang()->fields()->getSCOATOU('locality')
+    // $justin->listDepartmentsLang()->fields()->getSCOATOU('area')
+
+);
+```
+### getRegionSCOATOU
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getRegionSCOATOU()
+
+);
+```
+### getCitySCOATOU
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getCitySCOATOU()
+
+);
+```
+### getLocalitySCOATOU
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getLocalitySCOATOU()
+
+);
+```
+### getAreaRegionSCOATOU
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getAreaRegionSCOATOU()
+
+);
+```
+### getType
+#### Пример 1
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->city()->getType()
+
+);
+```
+#### Пример 2
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listCities()->fields()->owner()->geType()
+
+);
+```
+### getBranchID
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getBranchID()
+
+);
+```
+### getAddress
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getAddress()
+
+);
+```
+### getPosition
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getPosition()
+
+);
+```
+### getWeightLimit
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getWeightLimit()
+
+);
+```
+### getQuereVisit
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getQuereVisit()
+
+);
+```
+### getAgent
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getAgent()
+
+);
+```
+### getPayCard
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getPayCard()
+
+);
+```
+### getAcceptPay
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getAcceptPay()
+
+);
+```
+### getPostmat
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getPostmat()
+
+);
+```
+### getCodeHolding
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getCodeHolding()
+
+);
+```
+### getShedulerID
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getShedulerID()
+
+);
+```
+### getID
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartments()->fields()->getID()
+
+);
+```
+### getEnum
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->typeDepart()->getEnum()
+
+);
+```
+### getValue
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->typeDepart()->getValue()
+
+);
+```
+### getDepartNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getDepartNumber()
+
+);
+```
+### getHouseNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->listDepartmentsLang()->fields()->getHouseNumber()
+
+);
+```
+### getLogin
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('login')->equal('Ваш логин')->keySeller()->fields()->getLogin()
+
+);
+```
+### getStatusDate
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getStatusDate()
+);
+```
+### getOrderNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getOrderNumber()
+);
+```
+### getClientNumber
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getClientNumber()
+);
+```
+###
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getTTN()
+);
+```
+### getDDepartment
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getDDepartment()
+);
+```
+### getADepartment
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Exchange')->setPassword('Exchange');
+
+print_r(
+
+    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getADepartment()
+);
+```
+### number
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Order;
+
+$order = new Order('RU', true);
+
+$order = ...
+
+print_r(
+
+    $order->fields()->number()
+
+);
+```
+### ttn
+```php
+include_once 'vendor/autoload.php';
+
+use Justin\Order;
+
+$order = new Order('RU', true);
+
+$order = ...
+
+print_r(
+
+    $order->fields()->ttn()
+
+);
+```
 # Filter
 
 ### filter
@@ -14,7 +1023,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -42,7 +1051,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -58,7 +1067,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -75,7 +1084,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -92,7 +1101,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -109,7 +1118,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -126,7 +1135,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -143,7 +1152,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -160,7 +1169,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -176,7 +1185,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -193,7 +1202,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -210,7 +1219,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
@@ -227,7 +1236,7 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-$justin->setLogin('Exchange')->setPassword('Exchange');
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
