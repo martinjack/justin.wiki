@@ -3,6 +3,7 @@
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Justin**
 
 ## Методы
+* [__construct]()
 * [setSandbox](https://github.com/martinjack/justin/wiki/API#setsandbox)
 * [setVersion](https://github.com/martinjack/justin/wiki/API#setversion)
 * [setLanguage](https://github.com/martinjack/justin/wiki/API#setlanguage)
@@ -24,6 +25,16 @@
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
 * [createSticker](https://github.com/martinjack/justin/wiki/API#createsticker)
 
+### __construct
+```php
+function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'UTC');
+```
+* return `object`
+* `$sandbox`: Песочница. По умолчанию: false
+* `$version`: Версия API. По умолчанию: v2
+* `$timeout`: Тайм-аут, на возврат ответа от сервера. По умолчанию: 60 секунд
+* `$connect_timeout`: Тайм-аут, на подключение к серверу. По умолчанию: 60 секунд
+* `$timezone`: Часовой пояс. По умолчанию: UTC
 #### setSandbox
 ```php
 function setSandbox($sandbox);
