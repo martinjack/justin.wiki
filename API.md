@@ -4,8 +4,6 @@
 
 ## Методы
 * [__construct](https://github.com/martinjack/justin/wiki/API#__construct)
-* [setSandbox](https://github.com/martinjack/justin/wiki/API#setsandbox)
-* [setVersion](https://github.com/martinjack/justin/wiki/API#setversion)
 * [setLanguage](https://github.com/martinjack/justin/wiki/API#setlanguage)
 * [setAuthLogin](https://github.com/martinjack/justin/wiki/API#setauthlogin)
 * [setAuthPassword](https://github.com/martinjack/justin/wiki/API#setauthpassword)
@@ -40,20 +38,6 @@ function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeo
 * `$timeout`: Тайм-аут, на возврат ответа от сервера. По умолчанию: 60 секунд
 * `$connect_timeout`: Тайм-аут, на подключение к серверу. По умолчанию: 60 секунд
 * `$timezone`: Часовой пояс. По умолчанию: UTC
-### Включить песочницу для тестирования.
-#### setSandbox
-```php
-function setSandbox($sandbox);
-```
-* return `object`
-* `$sandbox`: Песочница. Рекомендуется включать для тестирования методов. По умолчанию: false
-### Передать версию API.
-#### setVersion
-```php
-function setVersion($version = 'v2');
-```
-* return `object`
-* `$version`: Версия API. По умолчанию: v2
 ### Передать язык ответа сервера.
 #### setLanguage
 ```php
