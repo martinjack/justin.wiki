@@ -93,7 +93,7 @@ function getRaw();
 ### Получить данные ответа API. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getdata)
 #### getData
 ```php
-function getData()
+function getData();
 ```
 * return `array`
 ### Получить статус ответа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getstatus)
