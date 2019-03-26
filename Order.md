@@ -5,6 +5,7 @@
 ## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#order)
 
 ## Методы
+* [__construct](https://github.com/martinjack/justin/wiki/Order#__construct)
 * [orderVersion](https://github.com/martinjack/justin/wiki/Order#orderversion)
 * [create](https://github.com/martinjack/justin/wiki/Order#create)
 * [setNumber](https://github.com/martinjack/justin/wiki/Order#setnumber)
@@ -35,6 +36,17 @@
 * [orderPay](https://github.com/martinjack/justin/wiki/Order#orderpay)
 * [comment](https://github.com/martinjack/justin/wiki/Order#comment)
 
+### Настройка подключения.
+#### __construct
+```php
+function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'UTC');
+```
+* return `object`
+* `$sandbox`: Песочница. По умолчанию: false
+* `$version`: Версия API. По умолчанию: v2
+* `$timeout`: Тайм-аут, на возврат ответа от сервера. По умолчанию: 60 секунд
+* `$connect_timeout`: Тайм-аут, на подключение к серверу. По умолчанию: 60 секунд
+* `$timezone`: Часовой пояс. По умолчанию: UTC
 ### Указываем версию API.
 #### orderVersion
 ```php
