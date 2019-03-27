@@ -153,9 +153,10 @@ function getNeartDepartment($address);
 ### Получить список статусов.
 #### listStatuses
 ```php
-function listStatuses($limit = 0);
+function listStatuses($filter = [], $limit = 0);
 ```
 * return `object`
+* `$filter`: Фильтр для более точного поиска. По умолчанию: пустой
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ### Получить ключ продавца.
 #### keySeller
@@ -181,17 +182,19 @@ function trackingHistory($number);
 ### Получить список статусов заказа. Старый метод.
 #### getStatusHistory
 ```php
-function getStatusHistory($filter = []);
+function getStatusHistory($filter = [], $limit = 0);
 ```
 * return `object`
 * `$filter`: Фильтр поиска по полю orderNumber историй заказа. По умолчанию: пустой
+* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ### Получить список статусов заказа.
 #### getStatusHistoryF
 ```php
-function getStatusHistoryF($fitler = [], $senderID = '');
+function getStatusHistoryF($fitler = [], $limit = 0, $senderID = '');
 ```
 * return `object`
 * `$filter`: Фильтр поиска по полю orderNumber историй заказа. По умолчанию: пустой
+* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 * `$senderID`: ID отправителя. По умолчанию: пустое
 ### Создать новый стикер в формате PDF.
 #### createSticker
