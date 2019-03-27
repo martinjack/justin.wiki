@@ -1618,15 +1618,80 @@ print_r(
 
 # Exceptions
 
-###
 ```php
-```
-###
-```php
-```
-###
-```php
-```
-###
-```php
+include_once 'vendor/autoload.php';
+
+use Justin\Justin;
+use Justin\Exceptions\JustinApiException;
+use Justin\Exceptions\JustinDataException;
+use Justin\Exceptions\JustinFileException;
+use Justin\Exceptions\JustinHttpException;
+use Justin\Exceptions\JustinResponseException;
+use Justin\Exceptions\JustinAuthException;
+
+$justin = new Justin('RU', true);
+
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
+try {
+
+    $justin->name('code')->equal('25')->listRegions()
+
+} catch (JustinApiException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+
+} catch (JustinDataException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+
+} catch (JustinResponseException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+    echo "\n";
+    print_r(
+
+        $exception->getRequest()
+
+    );
+
+} catch (JustinHttpException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+
+} catch (JustinFileException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+
+} catch (JustinAuthException $exception) {
+
+    print_r(
+
+        $exception->getResponse()
+
+    );
+
+}
+
+
 ```
