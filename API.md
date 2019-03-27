@@ -199,10 +199,17 @@ function getStatusHistoryF($fitler = [], $limit = 0, $senderID = '');
 ### Создать новый стикер в формате PDF.
 #### createSticker
 ```php
-function createSticker($orderNumber, $path, $type = false, $version = 'v1');
+function createSticker($orderNumber, $path, $type = 0, $version = 'v1');
 ```
 * return `boolean`: Статус сохранения PDF
 * `$orderNumber`: Номер заказа
 * `$path`: Путь сохранения PDF файла
-* `type`: true = Стикер имеет название или ФИО отправителя и получателя | false = Стикер имеет имена отправителя и получателя
+* `type`: Тип стикера
+
+  0 = Стикер имеет название или ФИО отправителя и получателя.
+
+  1 = Стикер имеет имена отправителя и получателя.
+
+  2 = Стикер имеет адрес получателя, если была оформлена доставка за адресом.
+
 * `version`: Версия API. По умолчанию: v1
