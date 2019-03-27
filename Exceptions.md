@@ -4,34 +4,34 @@
 
 ## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#exceptions)
 
-## Основой класс исключения
-### JustinResponseException
+### Основой класс исключения
+##### JustinResponseException
 * return `exception`
 ### Проблемы c API
-### JustinApiException
+##### JustinApiException
 * return `exception`
 ### Проблемы с авторизацией на сервере
-#### JustinAuthException
+##### JustinAuthException
 * return `exception`
 ### Проблемы с обработкой полученных данных
-#### JustinDataException
+##### JustinDataException
 * return `exception`
 ### Проблемы с сохранением PDF стикера
-#### JustinFileException
+##### JustinFileException
 * return `exception`
 ### Проблемы с подключением к серверу
-#### JustinHttpException
+##### JustinHttpException
 * return `exception`
 
 ## Методы
 
-## Вернуть запрос к серверу API
-### getRequest
+### Вернуть запрос к серверу API
+#### getRequest
 ```php
 function getRequest();
 ```
-## Вернуть ответ от сервера API
-### getResponse
+### Вернуть ответ от сервера API
+#### getResponse
 ```php
 function getResponse();
 ```
