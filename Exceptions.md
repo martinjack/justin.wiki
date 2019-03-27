@@ -2,11 +2,13 @@
 
 Страница описывает все классы исключения для работы с Justin API.
 
-### Основой класс исключения
-### JustinException
+## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#exceptions)
+
+## Основой класс исключения
+### JustinResponseException
 * return `exception`
 ### Проблемы c API
-### JustinAPIException
+### JustinApiException
 * return `exception`
 ### Проблемы с авторизацией на сервере
 #### JustinAuthException
@@ -20,3 +22,16 @@
 ### Проблемы с подключением к серверу
 #### JustinHttpException
 * return `exception`
+
+## Методы
+
+## Вернуть запрос к серверу API
+### getRequest
+```php
+function getRequest();
+```
+## Вернуть ответ от сервера API
+### getResponse
+```php
+function getResponse();
+```
