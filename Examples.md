@@ -374,6 +374,13 @@ print_r(
 
     $justin->name('orderNumber')->equal('ИД заказа
     ')->getStatusHistoryF()->fields()->order()
+    // $justin
+    //     ->name('orderNumber')
+    //     ->like('201810165')
+    //     ->name('TTN')
+    //     ->equal('75106031300725001')
+    //     ->getStatusHistoryF()
+    //     ->getRaw()
 
 );
 ```
@@ -1607,4 +1614,19 @@ print_r(
     // $newOrder->getRaw()
 
 );
+```
+
+# Exceptions
+
+###
+```php
+```
+###
+```php
+```
+###
+```php
+```
+###
+```php
 ```
