@@ -1474,11 +1474,11 @@ print_r(
 ```php
 include_once 'vendor/autoload.php';
 
-use Justin\Order;
+use Justin\Justin;
 
-$order = new Order('RU', true);
+$order = new Justin('RU', true);
 
-$order->setKey('e315ffa3-94bd-11e8-80c1-525400fb7782');
+$order->setKey('Ваш ключ API');
 
 $newOrder = $order
     ->setNumber('52525')
@@ -1520,7 +1520,7 @@ $newOrder = $order
     ->requireDelivery(false)
     ->orderPay(true)
     ->comment('Тест заказ')
-    ->create();
+    ->createOrder();
 
 print_r(
 
@@ -1539,13 +1539,13 @@ print_r(
 ```php
 include_once 'vendor/autoload.php';
 
-use Justin\Order;
+use Justin\Justin;
 
-$order = new Order('RU', true);
+$order = new Justin('RU', true);
 
-$order->setKey('e315ffa3-94bd-11e8-80c1-525400fb7782');
+$order->setKey('Ваш ключ API');
 
-$newOrder = $order->create(
+$newOrder = $order->createOrder(
 
     [
         'number'                         => '123456',
@@ -1614,6 +1614,24 @@ print_r(
     // $newOrder->getRaw()
 
 );
+```
+
+#### Пример 3 (Добавление груза в массив данных грузовых мест)
+```php
+
+$order = new Justin('RU', true);
+
+$cargoList = $order
+        ->cargoMarking('1')
+        ->cargoWeight('1')
+        ->cargoWidth('10')
+        ->cargoHeight('15')
+        ->cargoDepth('20')
+        ->addCargo();
+
+$order->cargoList()->createOrder();
+
+
 ```
 
 # Exceptions
