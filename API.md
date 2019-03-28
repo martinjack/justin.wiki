@@ -19,6 +19,7 @@
 * [listDepartments](https://github.com/martinjack/justin/wiki/API#listdepartments)
 * [listDepeartmentsLang](https://github.com/martinjack/justin/wiki/API#listdepartmentslang)
 * [getNeartDepartment](https://github.com/martinjack/justin/wiki/API#getNeartDepartment)
+* [cancelOrder](https://github.com/martinjack/justin/wiki/API#cancelOrder)
 * [listStatuses](https://github.com/martinjack/justin/wiki/API#liststatuses)
 * [keySeller](https://github.com/martinjack/justin/wiki/API#keyseller)
 * [currentStatus](https://github.com/martinjack/justin/wiki/API#currentStatus)
@@ -149,7 +150,15 @@ function listDepartmentsLang($filter = [], $limit = 0);
 function getNeartDepartment($address);
 ```
 * return `object`
-* `$address`:
+* `$address`: Адрес
+### Отмена заказа.
+#### cancelOrder
+```php
+function cancelOrder($number, $version = 'v1');
+```
+* return `object`
+* `$number`: Номер заказа. По умолчанию: v1
+* `$version`: Версия API
 ### Получить список статусов.
 #### listStatuses
 ```php
