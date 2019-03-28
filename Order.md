@@ -5,9 +5,7 @@
 ## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#order)
 
 ## Методы
-* [__construct](https://github.com/martinjack/justin/wiki/Order#__construct)
 * [orderVersion](https://github.com/martinjack/justin/wiki/Order#orderversion)
-* [create](https://github.com/martinjack/justin/wiki/Order#create)
 * [setNumber](https://github.com/martinjack/justin/wiki/Order#setnumber)
 * [setDate](https://github.com/martinjack/justin/wiki/Order#setdate)
 * [senderCityID](https://github.com/martinjack/justin/wiki/Order#sendercityid)
@@ -24,6 +22,16 @@
 * [countPlace](https://github.com/martinjack/justin/wiki/Order#countplace)
 * [weight](https://github.com/martinjack/justin/wiki/Order#weight)
 * [volume](https://github.com/martinjack/justin/wiki/Order#volume)
+* [deliveryType](https://github.com/martinjack/justin/wiki/Order#deliveryType)
+* [codType](https://github.com/martinjack/justin/wiki/Order#codType)
+* [cardNumber](https://github.com/martinjack/justin/wiki/Order#cardNumber)
+* [cargoList](https://github.com/martinjack/justin/wiki/Order#cargoList)
+* [cargoMarking](https://github.com/martinjack/justin/wiki/Order#cargoMarking)
+* [cargoWeight](https://github.com/martinjack/justin/wiki/Order#cargoWeight)
+* [cargoWidth](https://github.com/martinjack/justin/wiki/Order#cargoWidth)
+* [cargoHeigth](https://github.com/martinjack/justin/wiki/Order#cargoHeigth)
+* [cargoDepth](https://github.com/martinjack/justin/wiki/Order#cargoDepth)
+* [addCargo](https://github.com/martinjack/justin/wiki/Order#addCargo)
 * [costDeclared](https://github.com/martinjack/justin/wiki/Order#costdeclared)
 * [develiryAmount](https://github.com/martinjack/justin/wiki/Order#deliveryamount)
 * [deliveryPay](https://github.com/martinjack/justin/wiki/Order#deliveryPay)
@@ -36,17 +44,6 @@
 * [orderPay](https://github.com/martinjack/justin/wiki/Order#orderpay)
 * [comment](https://github.com/martinjack/justin/wiki/Order#comment)
 
-### Настройка подключения.
-#### __construct
-```php
-function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'UTC');
-```
-* return `object`
-* `$sandbox`: Песочница. По умолчанию: false
-* `$version`: Версия API. По умолчанию: v2
-* `$timeout`: Тайм-аут, на возврат ответа от сервера. По умолчанию: 60 секунд
-* `$connect_timeout`: Тайм-аут, на подключение к серверу. По умолчанию: 60 секунд
-* `$timezone`: Часовой пояс. По умолчанию: UTC
 ### Указываем версию API.
 #### orderVersion
 ```php
@@ -54,13 +51,6 @@ function orderVersion($version = 'v1');
 ```
 * return `object`
 * `$version`: Версия API. По умолчанию: v1
-### Создание заказа на доставку.
-#### create
-```php
-function create($data = []);
-```
-* return `object`
-* `$data`: Массив данных
 ### Указываем уникальный номер заказа.
 #### setNumber
 ```php
@@ -173,6 +163,89 @@ function volume($volume);
 ```
 * return `object`
 * `$volume`: Объем
+### Тип заказа.
+#### delivetyType
+```php
+function deliveryType($type = 0);
+```
+* return `object`
+* `$type`: Заказ. По умолчанию: 0
+    
+    0 - B2C
+    
+    1 - C2C
+    
+    2 - B2B
+    
+    3 - C2B
+
+### Форма выдачи COD.
+#### codType
+```php
+function codeType($type);
+```
+* return `object`
+* `$type`: Тип расчета
+    
+    0 - наличных расчет
+
+    1 - безналичный расчет
+
+### Номер банковской карты.
+#### cardNumber
+```php
+function cardNumber($number);
+```
+* return `object`
+* `$number`: Номер карты
+### Массив данных грузовых мест. Содержит маркировки и ВГХ каждого ВМ.
+#### cargoList
+```php
+function cargoList($list = []);
+```
+* return `object`
+* `$list`: Массив данных. По умолчанию: пустой
+### Код маркировки ВМ.
+#### cargoMarking
+```php
+function cargoMarking($marking);
+```
+* return `object`
+* `$marking`: Код
+### Вес ВМ, кг.
+#### cargoWeight
+```php
+function cargoWeight($weight);
+```
+* return `object`
+* `$weight`: Вес
+### Ширина ВМ, см.
+#### cargoWidth
+```php
+function cargoWidth($width);
+```
+* return `object`
+* `$width`: Ширина в см
+### Высота ВМ, см. 
+#### cargoHeight
+```php
+function cargoHeight($height);
+```
+* return `object`
+* `$height`: Высота в см
+### Глубина ВМ, см.
+#### cargoDepth
+```php
+function cargoDepth($depth);
+```
+* return `object`
+* `$depth`: Глубина в см
+### Добавить груз в список
+#### addCargo
+```php
+function addCargo();
+```
+* return `object`
 ### Указываем стоимость заказа, что декларируется.
 #### costDeclared
 ```php
