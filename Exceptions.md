@@ -22,6 +22,9 @@
 ### Проблемы с подключением к серверу
 ##### JustinHttpException
 * return `exception`
+### Проблемы с созданием нового заказа
+#### JustinOrderException
+* return `exception`
 
 ## Методы
 
