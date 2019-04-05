@@ -2,7 +2,7 @@
 
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Order**
 
-## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#order)
+## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#order-1)
 
 ## Методы
 * [orderVersion](https://github.com/martinjack/justin/wiki/Order#orderversion)
