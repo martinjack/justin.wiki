@@ -129,7 +129,7 @@ function receiverBranchID($id)
 * return `object`
 * `$id`: Номер отделения
 ### Указываем адрес получения (забора) заказа.
-#### addressReceipt
+#### addressPickup
 ```php
 function addressPickup($address);
 ```
