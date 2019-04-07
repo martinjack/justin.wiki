@@ -4,6 +4,7 @@
 
 ## Методы
 * [__construct](https://github.com/martinjack/justin/wiki/API#__construct)
+* [currentStatus](https://github.com/martinjack/justin/wiki/API#currentStatus)
 * [setLanguage](https://github.com/martinjack/justin/wiki/API#setlanguage)
 * [setAuthLogin](https://github.com/martinjack/justin/wiki/API#setauthlogin)
 * [setAuthPassword](https://github.com/martinjack/justin/wiki/API#setauthpassword)
@@ -11,21 +12,21 @@
 * [setLogin](https://github.com/martinjack/justin/wiki/API#setlogin)
 * [setPassword](https://github.com/martinjack/justin/wiki/API#setpassword)
 * [listRegions](https://github.com/martinjack/justin/wiki/API#listregions)
-* [listAreasRegions](https://github.com/martinjack/justin/wiki/API#listareasregions)
+* [listAreasRegion](https://github.com/martinjack/justin/wiki/API#listareasregions)
 * [listCities](https://github.com/martinjack/justin/wiki/API#listcities)
 * [listCityRegion](https://github.com/martinjack/justin/wiki/API#listcityregion)
 * [listStreetsCity](https://github.com/martinjack/justin/wiki/API#liststreetscity)
 * [getBranch](https://github.com/martinjack/justin/wiki/API#getBranch)
 * [listDepartments](https://github.com/martinjack/justin/wiki/API#listdepartments)
-* [listDepeartmentsLang](https://github.com/martinjack/justin/wiki/API#listdepartmentslang)
+* [listDepartmentsLang](https://github.com/martinjack/justin/wiki/API#listdepartmentslang)
 * [getNeartDepartment](https://github.com/martinjack/justin/wiki/API#getNeartDepartment)
 * [cancelOrder](https://github.com/martinjack/justin/wiki/API#cancelOrder)
 * [listStatuses](https://github.com/martinjack/justin/wiki/API#liststatuses)
 * [keySeller](https://github.com/martinjack/justin/wiki/API#keyseller)
-* [currentStatus](https://github.com/martinjack/justin/wiki/API#currentStatus)
 * [trackingHistory](https://github.com/martinjack/justin/wiki/API#currentStatus)
 * [getStatusHistory](https://github.com/martinjack/justin/wiki/API#getstatushistory)
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
+* [createOrder](https://github.com/martinjack/justin/wiki/API#createorder)
 * [createSticker](https://github.com/martinjack/justin/wiki/API#createsticker)
 
 ### Настройка подключения.
@@ -205,6 +206,14 @@ function getStatusHistoryF($fitler = [], $limit = 0, $senderID = '');
 * `$filter`: Фильтр поиска по полю orderNumber историй заказа. По умолчанию: пустой
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 * `$senderID`: ID отправителя. По умолчанию: пустое
+### Создать новый заказ на доставку.
+#### createOrder
+```php
+function createOrder($data = [], $version = 'v1');
+```
+* return `object`
+* `$data`: Массив данных заказа. По умолчанию: пустой
+* `$version`: Версия API order. По умолчанию: v1
 ### Создать новый стикер в формате PDF.
 #### createSticker
 ```php
