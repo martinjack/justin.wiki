@@ -17,7 +17,7 @@
 * [receiverContact](https://github.com/martinjack/justin/wiki/Order#receivercontact)
 * [receiverPhone](https://github.com/martinjack/justin/wiki/Order#receiverphone)
 * [receiverBranchID](https://github.com/martinjack/justin/wiki/Order#receiverbranchid)
-* [addressReceipt](https://github.com/martinjack/justin/wiki/Order#addressreceipt)
+* [addressPickup](https://github.com/martinjack/justin/wiki/Order#addressPickup)
 * [requirePickup](https://github.com/martinjack/justin/wiki/Order#requirePickup)
 * [countPlace](https://github.com/martinjack/justin/wiki/Order#countplace)
 * [weight](https://github.com/martinjack/justin/wiki/Order#weight)
@@ -128,10 +128,10 @@ function receiverBranchID($id)
 ```
 * return `object`
 * `$id`: Номер отделения
-### Указываем адрес получателя заказа.
+### Указываем адрес получения (забора) заказа.
 #### addressReceipt
 ```php
-function addressReceipt($address);
+function addressPickup($address);
 ```
 * return `object`
 * `$address`: Адрес получателя
