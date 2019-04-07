@@ -134,7 +134,7 @@ function receiverBranchID($id)
 function addressPickup($address);
 ```
 * return `object`
-* `$address`: Адрес получателя
+* `$address`: Адрес
 ### Указываем, необходимость забрать заказ у отправителя.
 #### requirePickup
 ```php
