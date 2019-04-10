@@ -16,30 +16,42 @@
 * [listCities](https://github.com/martinjack/justin/wiki/API#listcities)
 * [listCityRegion](https://github.com/martinjack/justin/wiki/API#listcityregion)
 * [listStreetsCity](https://github.com/martinjack/justin/wiki/API#liststreetscity)
+* [branchTypes](https://github.com/martinjack/justin/wiki/API#branchtypes)
 * [getBranch](https://github.com/martinjack/justin/wiki/API#getBranch)
 * [listDepartments](https://github.com/martinjack/justin/wiki/API#listdepartments)
 * [listDepartmentsLang](https://github.com/martinjack/justin/wiki/API#listdepartmentslang)
+* [branchSchedule](https://github.com/martinjack/justin/wiki/API#branchschedule)
 * [getNeartDepartment](https://github.com/martinjack/justin/wiki/API#getNeartDepartment)
+* [createOrder](https://github.com/martinjack/justin/wiki/API#createorder)
 * [cancelOrder](https://github.com/martinjack/justin/wiki/API#cancelOrder)
 * [listStatuses](https://github.com/martinjack/justin/wiki/API#liststatuses)
 * [keySeller](https://github.com/martinjack/justin/wiki/API#keyseller)
 * [trackingHistory](https://github.com/martinjack/justin/wiki/API#currentStatus)
 * [getStatusHistory](https://github.com/martinjack/justin/wiki/API#getstatushistory)
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
-* [createOrder](https://github.com/martinjack/justin/wiki/API#createorder)
+* [listOrders](https://github.com/martinjack/justin/wiki/API#listorders)
+* [orderInfo](https://github.com/martinjack/justin/wiki/API#orderinfo)
 * [createSticker](https://github.com/martinjack/justin/wiki/API#createsticker)
 
 ### Настройка подключения.
 #### __construct
 ```php
-function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'UTC');
+function __construct($language = 'UA', $sandbox = false, $version = 'v2', $timeout = 60, $connect_timeout = 60, $timezone = 'Europe/Kiev');
 ```
 * return `object`
 * `$sandbox`: Песочница. По умолчанию: false
 * `$version`: Версия API. По умолчанию: v2
 * `$timeout`: Тайм-аут, на возврат ответа от сервера. По умолчанию: 60 секунд
 * `$connect_timeout`: Тайм-аут, на подключение к серверу. По умолчанию: 60 секунд
-* `$timezone`: Часовой пояс. По умолчанию: UTC
+* `$timezone`: Часовой пояс. По умолчанию: Europe/Kiev
+### Режим песочницы
+#### setSandbox
+```php
+function setSandbox($sandbox, $type = 'justin_pms');
+```
+* return `object`
+* `$sandbox`: Включить песочницу. 
+* `$type`: Тип. По умолчанию: justin_pms
 ### Передать язык ответа сервера.
 #### setLanguage
 ```php
@@ -122,6 +134,13 @@ function listStreetsCity($filter = [], $limit = 0);
 * return `object`
 * `$filter`: Фильтр для более точного поиска. По умолчанию: пустой
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
+### Получить список типов отделений.
+#### branchTypes
+```php
+function branchTypes($limit = 0);
+```
+* return `object`
+* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ### Получить информацию про отделение.
 #### getBranch
 ```php
@@ -129,7 +148,7 @@ function getBranch($id)
 ```
 * return `object`
 * `$id`: ИД отделения
-### Получить список отделений. Старый метод
+### Получить список отделений. Старый метод.
 #### listDepartments
 ```php
 function listDepartments($filter = [], $limit = 0);
@@ -145,6 +164,14 @@ function listDepartmentsLang($filter = [], $limit = 0);
 * return `object`
 * `$filter`: Фильтр для более точного поиска. По умолчанию: пустой
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
+### Получить расписание работы отделения.
+#### branchSchedule
+```php
+function branchSchedule($filter = [], $limit = 0);
+```
+* return `object`
+* `$filter`: Фильтр для более точного поиска. По умолчанию: пусто 
+* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ###  Получить ближайшее отделение по адресу.
 #### getNeartDepartment
 ```php
@@ -152,6 +179,14 @@ function getNeartDepartment($address);
 ```
 * return `object`
 * `$address`: Адрес
+### Создать новый заказ на доставку.
+#### createOrder
+```php
+function createOrder($data = [], $version = 'v1');
+```
+* return `object`
+* `$data`: Массив данных заказа. По умолчанию: пустой
+* `$version`: Версия API order. По умолчанию: v1
 ### Отмена заказа.
 #### cancelOrder
 ```php
@@ -206,23 +241,32 @@ function getStatusHistoryF($fitler = [], $limit = 0, $senderID = '');
 * `$filter`: Фильтр поиска по полю orderNumber историй заказа. По умолчанию: пустой
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 * `$senderID`: ID отправителя. По умолчанию: пустое
-### Создать новый заказ на доставку.
-#### createOrder
+### Получить список заказов за указанный период.
+#### listOrders
 ```php
-function createOrder($data = [], $version = 'v1');
+function listOrders($date, $version = 'v1');
 ```
 * return `object`
-* `$data`: Массив данных заказа. По умолчанию: пустой
-* `$version`: Версия API order. По умолчанию: v1
+* `$date`: Дата периода заказов
+* `$version`: Версия API. По умолчанию: v1
+### Получить информацию о заказе.
+#### orderInfo
+```php
+function orderInfo($number, $version = 'v1');
+```
+* return `object`
+* `$number`: Номер заказа
+* `$version`: Версия API. По умолчанию: v1
 ### Создать новый стикер в формате PDF.
 #### createSticker
 ```php
-function createSticker($orderNumber, $path, $type = 0, $version = 'v1');
+function createSticker($orderNumber, $path, $show = false, $type = 0, $version = 'v1');
 ```
 * return `boolean`: Статус сохранения PDF
 * `$orderNumber`: Номер заказа
 * `$path`: Путь сохранения PDF файла
-* `type`: Тип стикера
+* `$show`: Вывод PDF содержимого на страницу
+* `$type`: Тип стикера
 
   0 = Стикер имеет название или ФИО отправителя и получателя.
 
