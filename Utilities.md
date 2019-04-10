@@ -3,7 +3,7 @@
 Страница описывает все методы, аргументы для работы с Justin API. Класс **Utils**
 
 ## Методы
-* [dateParse]()
+* [dateParse](https://github.com/martinjack/justin/wiki/Utilities)
 
 ### Получаем нормальный формат даты и времени
 #### dateParse
