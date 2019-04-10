@@ -25,7 +25,9 @@
 ### Проблемы с созданием нового заказа
 #### JustinOrderException
 * return `exception`
-
+### Проблемы с утилитой
+#### JustinUtilsException
+* return `exception`
 ## Методы
 
 ### Вернуть запрос к серверу API
