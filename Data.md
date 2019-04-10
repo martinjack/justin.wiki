@@ -20,7 +20,7 @@
 * [city](https://github.com/martinjack/justin/wiki/Data#city)
 * [locality](https://github.com/martinjack/justin/wiki/Data#locality)
 * [knot](https://github.com/martinjack/justin/wiki/Data#knot)
-* [direction](https://github.com/martinjack/justin/wiki/Data#direction  )
+* [direction](https://github.com/martinjack/justin/wiki/Data#direction)
 * [depart](https://github.com/martinjack/justin/wiki/Data#depart)
 * [typeDepart](https://github.com/martinjack/justin/wiki/Data#typedepart)
 * [areaRegion](https://github.com/martinjack/justin/wiki/Data#arearegion)
@@ -76,6 +76,47 @@
 * [format](https://github.com/martinjack/justin/wiki/Data#format)
 * [scheduDescr](https://github.com/martinjack/justin/wiki/Data#scheduDescr)
 * [distance](https://github.com/martinjack/justin/wiki/Data#distance)
+* [shortName](https://github.com/martinjack/justin/wiki/Data#shortname)
+* [data](https://github.com/martinjack/justin/wiki/Data#data)
+* [startWork](https://github.com/martinjack/justin/wiki/Data#startwork)
+* [endWork](https://github.com/martinjack/justin/wiki/Data#endwork)
+* [workData](https://github.com/martinjack/justin/wiki/Data#workdata)
+* [numberEN](https://github.com/martinjack/justin/wiki/Data#numberen)
+* [numberKIS](https://github.com/martinjack/justin/wiki/Data#numberkis)
+* [numberTTN](https://github.com/martinjack/justin/wiki/Data#numberttn)
+* [sender](https://github.com/martinjack/justin/wiki/Data#sender)
+* [receiver](https://github.com/martinjack/justin/wiki/Data#receiver)
+* [phoneSender](https://github.com/martinjack/justin/wiki/Data#phonesender)
+* [phoneReceiver](https://github.com/martinjack/justin/wiki/Data#phonereceiver)
+* [dateStatus](https://github.com/martinjack/justin/wiki/Data#datastatus)
+* [statusUUID](https://github.com/martinjack/justin/wiki/Data#statusuuid)
+* [senderCity](https://github.com/martinjack/justin/wiki/Data#senderstatus)
+* [senderContact](https://github.com/martinjack/justin/wiki/Data#sendercontact)
+* [addressPickup](https://github.com/martinjack/justin/wiki/Data#addresspickup)
+* [requirePickup](https://github.com/martinjack/justin/wiki/Data#requirepickup)
+* [senderBranch](https://github.com/martinjack/justin/wiki/Data#senderbranch)
+* [receiverContact](https://github.com/martinjack/justin/wiki/Data#receivercontact)
+* [countPlace](https://github.com/martinjack/justin/wiki/Data#countplace)
+* [volume](https://github.com/martinjack/justin/wiki/Data#volume)
+* [weight](https://github.com/martinjack/justin/wiki/Data#weight)
+* [costDeclared](https://github.com/martinjack/justin/wiki/Data#costdeclared)
+* [deliveryAmount](https://github.com/martinjack/justin/wiki/Data#deliveryamount)
+* [redeliveryAmount](https://github.com/martinjack/justin/wiki/Data#redeliveryamount)
+* [orderAmount](https://github.com/martinjack/justin/wiki/Data#orderamount)
+* [redeliveryPay](https://github.com/martinjack/justin/wiki/Data#redeliverypay)
+* [redeliveryPayer](https://github.com/martinjack/justin/wiki/Data#redeliverypayer)
+* [deliveryPay](https://github.com/martinjack/justin/wiki/Data#deliverypay)
+* [deliveryPayer](https://github.com/martinjack/justin/wiki/Data#deliverypayer)
+* [orderPay](https://github.com/martinjack/justin/wiki/Data#orderpay)
+* [deliveryType](https://github.com/martinjack/justin/wiki/Data#deliverytype)
+* [codType](https://github.com/martinjack/justin/wiki/Data#codtype)
+* [cardNumber](https://github.com/martinjack/justin/wiki/Data#cardnumber)
+* [description](https://github.com/martinjack/justin/wiki/Data#description)
+* [addDescription](https://github.com/martinjack/justin/wiki/Data#adddescription)
+* [marking](https://github.com/martinjack/justin/wiki/Data#marking)
+* [width](https://github.com/martinjack/justin/wiki/Data#width)
+* [height](https://github.com/martinjack/justin/wiki/Data#height)
+* [depth](https://github.com/martinjack/justin/wiki/Data#depth)
 
 ### Считывание данных запроса
 #### __construct
@@ -282,19 +323,19 @@ function getLocalitySCOATOU();
 function getAreaRegionSCOATOU();
 ```
 * return `string | array | null`
-### Получить тип. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#gettype)
-#### getType
+### Получить тип. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#type)
+#### type
 ```php
-function getType();
+function type();
 ```
 * return `string | array | null`
-### Получить ИД филиала. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getbranchid)
-#### getBranchID
+### Получить ИД филиала. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#branchid)
+#### branchID
 ```php
-function getBranchID();
+function branchID();
 ```
 * return `integer | array | null`
-### Получить адрес филиала. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getaddress)
+### Получить адрес. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getaddress)
 #### getAddress
 ```php
 function getAddress();
@@ -518,3 +559,294 @@ function scheduDescr();
 function distance();
 ```
 * return `string | null`
+### Получить короткое название. [Перейти к примеру]()
+#### shortName
+```php
+function shortName();
+```
+* return `string | array | null`
+### Получить дату. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### data
+```php
+function data($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
+
+    0 = Массив данных
+
+    1 = 2019-04-05 00:00:00
+
+    2 = 20190405 00:00:00
+
+    3 = 05-04-2019 00:00:00
+
+    4 = 05042019 00:00:00
+
+    5 = 00:00:00
+### Получить время начало рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### startWork
+```php
+function startWork($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
+
+    0 = Массив данных
+
+    1 = 2019-04-05 00:00:00
+
+    2 = 20190405 00:00:00
+
+    3 = 05-04-2019 00:00:00
+
+    4 = 05042019 00:00:00
+
+    5 = 00:00:00
+### Получить время окончания рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### endWork()
+```php
+function endWork($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
+
+    0 = Массив данных
+
+    1 = 2019-04-05 00:00:00
+
+    2 = 20190405 00:00:00
+
+    3 = 05-04-2019 00:00:00
+
+    4 = 05042019 00:00:00
+
+    5 = 00:00:00
+### Получить статус рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### workDay
+```php
+function workDay();
+```
+* return `boolean | array | null`
+### Получить номер заказа PMS системы. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberEN
+```php
+function numberEN();
+```
+* return `string | array | null`
+### Получить номер заказа с системы продавца. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberKIS
+```php
+function numberKIS();
+```
+* return `string | array | null`
+### Получить номер ТТН заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberTTN
+```php
+function numberTTN();
+```
+* return `string | array | null`
+### Получить отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### sender
+```php
+function sender();
+```
+* return `string | array | null`
+### Получить получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### receiver
+```php
+function receiver();
+```
+* return `string | array | null`
+### Получить телефон отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### phoneSender
+```php
+function phoneSender();
+```
+* return `string | array | null`
+### Получить телефон получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### phoneReceiver
+```php
+function phoneReceiver();
+```
+* return `string | array | null`
+### Получить дату статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### dateStatus
+```php
+function dateStatus();
+```
+* return `string | array | null`
+### Получить UUID статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### statusUUID
+```php
+function statusUUID();
+```
+* return `string | array | null`
+### Получить ID города отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### senderCity
+```php
+function senderCity();
+```
+* return `string | null`
+### Получить Название / ФИО отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity) 
+#### senderCompany
+```php
+function senderCompany();
+```
+* return `string | null`
+### Получить адрес забора заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### addressPickup
+```php
+function addressPickup();
+```
+* return `string | null`
+### Получить статус забора. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### requirePickup
+```php
+function requirePickup();
+```
+* return `boolean | null`
+### Получить номер отделения отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### senderBranch
+```php
+function senderBranch();
+```
+* return `string | null`
+### Получить ФИО получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### receiverContact
+```php
+function receiverContact();
+```
+* return `string | null`
+### Получить количество грузовых мест. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### countPlace
+```php
+function countPlace();
+```
+* return `string | null`
+### Получить объем в м3. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### volume
+```php
+function volume();
+```
+* return `string | null`
+### Получить вес в кг. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### weight
+```php
+function weight();
+```
+* return `string | null`
+### Получить задекларированную стоимость заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### costDeclared
+```php
+function costDeclared();
+```
+* return `string | null`
+### Получить стоимость доставки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryAmount
+```php
+function deliveryAmount();
+```
+* return `string | null`
+### Получить комиссию за достаку заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryAmount
+```php
+function redeliveryAmount();
+```
+* return `string | null`
+### Получить сумму за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### orderAmount
+```php
+function orderAmount();
+```
+* return `string | null`
+### Получить статус оплаты комиссии за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryPay
+```php
+function redeliveryPay();
+```
+* return `boolean | null`
+### Получить плательщика комиссии. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryPayer
+```php
+function redeliveryPayer();
+```
+* return `integer | null`
+### Получить статус оплаты за доставку заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryPay
+```php
+function deliveryPay();
+```
+* return `boolean | null`
+### Получить плательщика доставки заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryPayer
+```php
+function deliveryPayer();
+```
+* return `integer | null`
+### Получить статус оплаты за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### orderPay
+```php
+function orderPay();
+```
+* return `string | null`
+### Получить тип заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryType
+```php
+function deliveryType();
+```
+* return `integer | null`
+### Получить тип выдачи COD. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### codType
+```php
+function codType();
+```
+* return `integer | null`
+### Получить номер карты для COD. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### cardNumber
+```php
+function cardNumber();
+```
+* return `string | null`
+### Получить описание. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#description)
+#### description
+```php
+function description();
+```
+* return `string | null`
+### Получить добавленое описание. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity) 
+#### addDescription
+```php
+function addDescription();
+```
+* return `string | null`
+### Получить код маркировки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### marking
+```php
+function marking();
+```
+* return `string | array | null`
+### Получить ширину. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### width
+```php
+function width();
+```
+* return `string | array | null`
+### Получить высоту. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### height
+```php
+function height();
+```
+* return ``
+### Получить глубину, см. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### depth
+```php
+function depth();
+```
+* return `string | array | null`
