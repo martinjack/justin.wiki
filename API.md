@@ -260,12 +260,12 @@ function orderInfo($number, $version = 'v1');
 ### Создать новый стикер в формате PDF.
 #### createSticker
 ```php
-function createSticker($orderNumber, $path, $show = false, $type = 0, $version = 'v1');
+function createSticker($orderNumber, $show = false, $path = null, $type = 0, $version = 'v1');
 ```
 * return `boolean`: Статус сохранения PDF
 * `$orderNumber`: Номер заказа
-* `$path`: Путь сохранения PDF файла
 * `$show`: Вывод PDF содержимого на страницу
+* `$path`: Путь сохранения PDF файла
 * `$type`: Тип стикера
 
   0 = Стикер имеет название или ФИО отправителя и получателя.
