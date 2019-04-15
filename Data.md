@@ -1,1815 +1,852 @@
-![examples](https://github.com/martinjack/justin/blob/master/doc/examples.png "EXAMPLES")
+![data](https://github.com/martinjack/justin/blob/master/doc/data.png?raw=true "DATA")
+
+Страница описывает все методы, аргументы для работы с Justin API. Класс **Data**
+
+## Методы
+* [__construct](https://github.com/martinjack/justin/wiki/Data#__construct)
+* [getRaw](https://github.com/martinjack/justin/wiki/Data#getraw)
+* [getData](https://github.com/martinjack/justin/wiki/Data#getdata)
+* [getStatus](https://github.com/martinjack/justin/wiki/Data#getstatus)
+* [getResult](https://github.com/martinjack/justin/wiki/Data#getresult)
+* [getError](https://github.com/martinjack/justin/wiki/Data#geterror)
+* [getErrors](https://github.com/martinjack/justin/wiki/Data#geterrors)
+* [getMessage](https://github.com/martinjack/justin/wiki/Data#getmessage)
+* [totalRecords](https://github.com/martinjack/justin/wiki/Data#totalrecords)
+* [fields](https://github.com/martinjack/justin/wiki/Data#fields)
+* [first](https://github.com/martinjack/justin/wiki/Data#first)
+* [last](https://github.com/martinjack/justin/wiki/Data#last)
+* [owner](https://github.com/martinjack/justin/wiki/Data#owner)
+* [region](https://github.com/martinjack/justin/wiki/Data#region)
+* [city](https://github.com/martinjack/justin/wiki/Data#city)
+* [locality](https://github.com/martinjack/justin/wiki/Data#locality)
+* [knot](https://github.com/martinjack/justin/wiki/Data#knot)
+* [direction](https://github.com/martinjack/justin/wiki/Data#direction)
+* [depart](https://github.com/martinjack/justin/wiki/Data#depart)
+* [typeDepart](https://github.com/martinjack/justin/wiki/Data#typedepart)
+* [areaRegion](https://github.com/martinjack/justin/wiki/Data#arearegion)
+* [street](https://github.com/martinjack/justin/wiki/Data#street)
+* [counterpart](https://github.com/martinjack/justin/wiki/Data#counterpart)
+* [order](https://github.com/martinjack/justin/wiki/Data#order)
+* [statusOrder](https://github.com/martinjack/justin/wiki/Data#statusorder)
+* [senderID](https://github.com/martinjack/justin/wiki/Data#senderid)
+* [getUUID](https://github.com/martinjack/justin/wiki/Data#getuuid)
+* [getCode](https://github.com/martinjack/justin/wiki/Data#getcode)
+* [getDescr](https://github.com/martinjack/justin/wiki/Data#getdescr)
+* [getSCOATOU](https://github.com/martinjack/justin/wiki/Data#getscoatou)
+* [getRegionSCOATOU](https://github.com/martinjack/justin/wiki/Data#getregionscoatou)
+* [getCitySCOATOU](https://github.com/martinjack/justin/wiki/Data#getcityscoatou)
+* [getLocalitySCOATOU](https://github.com/martinjack/justin/wiki/Data#getlocalityscoatou)
+* [getAreaRegionSCOATOU](https://github.com/martinjack/justin/wiki/Data#getarearegionscoatou)
+* [getType](https://github.com/martinjack/justin/wiki/Data#gettype)
+* [getBranchID](https://github.com/martinjack/justin/wiki/Data#getbranchid)
+* [getAddress](https://github.com/martinjack/justin/wiki/Data#getaddress)
+* [getPosition](https://github.com/martinjack/justin/wiki/Data#getposition)
+* [getWeightLimit](https://github.com/martinjack/justin/wiki/Data#getweightlimit)
+* [getQuereVisit](https://github.com/martinjack/justin/wiki/Data#getquerevisit)
+* [getAgent](https://github.com/martinjack/justin/wiki/Data#getagent)
+* [getPayCard](https://github.com/martinjack/justin/wiki/Data#getpaycard)
+* [getAcceptPay](https://github.com/martinjack/justin/wiki/Data#getacceptpay)
+* [getPostmat](https://github.com/martinjack/justin/wiki/Data#getpostmat)
+* [getCodeHolding](https://github.com/martinjack/justin/wiki/Data#getcodeholding)
+* [getShedulerID](https://github.com/martinjack/justin/wiki/Data#getshedulerid)
+* [getID](https://github.com/martinjack/justin/wiki/Data#getid)
+* [getEnum](https://github.com/martinjack/justin/wiki/Data#getEnum)
+* [getValue](https://github.com/martinjack/justin/wiki/Data#getValue)
+* [getDepartNumber](https://github.com/martinjack/justin/wiki/Data#getdepartnumber)
+* [getHouseNumber](https://github.com/martinjack/justin/wiki/Data#gethousenumber)
+* [getLogin](https://github.com/martinjack/justin/wiki/Data#getlogin)
+* [getStatusDate](https://github.com/martinjack/justin/wiki/Data#getstatusdate)
+* [getOrderNumber](https://github.com/martinjack/justin/wiki/Data#getordernumber)
+* [getClientNumber](https://github.com/martinjack/justin/wiki/Data#getclientnumber)
+* [getTTN](https://github.com/martinjack/justin/wiki/Data#getttn)
+* [getDDepartment](https://github.com/martinjack/justin/wiki/Data#getddepartment)
+* [getADepartment](https://github.com/martinjack/justin/wiki/Data#getadepartment)
+* [ttn](https://github.com/martinjack/justin/wiki/Data#ttn)
+* [number](https://github.com/martinjack/justin/wiki/Data#number)
+* [orderNumber](https://github.com/martinjack/justin/wiki/Data#orderNumber)
+* [orderDescr](https://github.com/martinjack/justin/wiki/Data#orderDescr)
+* [date](https://github.com/martinjack/justin/wiki/Data#date)
+* [time](https://github.com/martinjack/justin/wiki/Data#time)
+* [dateAdded](https://github.com/martinjack/justin/wiki/Data#dateAdded)
+* [status](https://github.com/martinjack/justin/wiki/Data#status)
+* [deparNumber](https://github.com/martinjack/justin/wiki/Data#deparNumber)
+* [deparAddress](https://github.com/martinjack/justin/wiki/Data#deparAddress)
+* [address](https://github.com/martinjack/justin/wiki/Data#address)
+* [getLocality](https://github.com/martinjack/justin/wiki/Data#getLocality)
+* [format](https://github.com/martinjack/justin/wiki/Data#format)
+* [scheduDescr](https://github.com/martinjack/justin/wiki/Data#scheduDescr)
+* [distance](https://github.com/martinjack/justin/wiki/Data#distance)
+* [shortName](https://github.com/martinjack/justin/wiki/Data#shortname)
+* [data](https://github.com/martinjack/justin/wiki/Data#data)
+* [startWork](https://github.com/martinjack/justin/wiki/Data#startwork)
+* [endWork](https://github.com/martinjack/justin/wiki/Data#endwork)
+* [workData](https://github.com/martinjack/justin/wiki/Data#workdata)
+* [numberEN](https://github.com/martinjack/justin/wiki/Data#numberen)
+* [numberKIS](https://github.com/martinjack/justin/wiki/Data#numberkis)
+* [numberTTN](https://github.com/martinjack/justin/wiki/Data#numberttn)
+* [sender](https://github.com/martinjack/justin/wiki/Data#sender)
+* [receiver](https://github.com/martinjack/justin/wiki/Data#receiver)
+* [phoneSender](https://github.com/martinjack/justin/wiki/Data#phonesender)
+* [phoneReceiver](https://github.com/martinjack/justin/wiki/Data#phonereceiver)
+* [dateStatus](https://github.com/martinjack/justin/wiki/Data#datastatus)
+* [statusUUID](https://github.com/martinjack/justin/wiki/Data#statusuuid)
+* [senderCity](https://github.com/martinjack/justin/wiki/Data#senderstatus)
+* [senderContact](https://github.com/martinjack/justin/wiki/Data#sendercontact)
+* [addressPickup](https://github.com/martinjack/justin/wiki/Data#addresspickup)
+* [requirePickup](https://github.com/martinjack/justin/wiki/Data#requirepickup)
+* [senderBranch](https://github.com/martinjack/justin/wiki/Data#senderbranch)
+* [receiverContact](https://github.com/martinjack/justin/wiki/Data#receivercontact)
+* [countPlace](https://github.com/martinjack/justin/wiki/Data#countplace)
+* [volume](https://github.com/martinjack/justin/wiki/Data#volume)
+* [weight](https://github.com/martinjack/justin/wiki/Data#weight)
+* [costDeclared](https://github.com/martinjack/justin/wiki/Data#costdeclared)
+* [deliveryAmount](https://github.com/martinjack/justin/wiki/Data#deliveryamount)
+* [redeliveryAmount](https://github.com/martinjack/justin/wiki/Data#redeliveryamount)
+* [orderAmount](https://github.com/martinjack/justin/wiki/Data#orderamount)
+* [redeliveryPay](https://github.com/martinjack/justin/wiki/Data#redeliverypay)
+* [redeliveryPayer](https://github.com/martinjack/justin/wiki/Data#redeliverypayer)
+* [deliveryPay](https://github.com/martinjack/justin/wiki/Data#deliverypay)
+* [deliveryPayer](https://github.com/martinjack/justin/wiki/Data#deliverypayer)
+* [orderPay](https://github.com/martinjack/justin/wiki/Data#orderpay)
+* [deliveryType](https://github.com/martinjack/justin/wiki/Data#deliverytype)
+* [codType](https://github.com/martinjack/justin/wiki/Data#codtype)
+* [cardNumber](https://github.com/martinjack/justin/wiki/Data#cardnumber)
+* [description](https://github.com/martinjack/justin/wiki/Data#description)
+* [addDescription](https://github.com/martinjack/justin/wiki/Data#adddescription)
+* [marking](https://github.com/martinjack/justin/wiki/Data#marking)
+* [width](https://github.com/martinjack/justin/wiki/Data#width)
+* [height](https://github.com/martinjack/justin/wiki/Data#height)
+* [depth](https://github.com/martinjack/justin/wiki/Data#depth)
 
-Страница описывает примеры использование библиотеки **Justin API**
-
-# Data
-
-### getRaw
+### Считывание данных запроса
+#### __construct
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getRaw()
-
-);
+function __construct($raw);
 ```
-### getData
+* return `object`
+* `$raw`: Массив данных ответа API
+### Получить сырье ответа данных API. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getraw)
+#### getRaw
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getData()
-
-);
-
+function getRaw();
 ```
-### getStatus
+* return `array`
+### Получить данные ответа API. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getdata)
+#### getData
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getStatus()
-
-);
+function getData();
 ```
-### getResult
+* return `array`
+### Получить статус ответа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getstatus)
+#### getStatus
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getResult()
-
-);
+function getStatus();
 ```
-### getError
+* return `boolean | null`
+### Получить результат запроса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getresult)
+#### getResult
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getError()
-
-);
+function getResult();
 ```
-### getErrors
+* return `string | null`
+### Получить код ошибки API. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#geterror)
+#### getError
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getErrors()
-
-);
+function getError();
 ```
-### getMessage
+* return `integer | null`
+### Получить список ошибок. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#geterrors)
+#### getErrors
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->getMessage()
-
-);
+function getErrors();
 ```
-### totalRecords
+* return `array | null`
+### Получить сообщение API. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getmessage)
+#### getMessage
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->totalRecords()
-
-);
+function getMessage();
 ```
-### fields
+* return `string | null`
+### Получить количество записей. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#totalrecords)
+#### totalRecords
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()
-
-);
+function totalRecords();
 ```
-### first
+* return `integer | null`
+### Получить поля с данными. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#fields)
+#### fields
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()->first()
-
-);
+function fields();
 ```
-### last
+* return `array`
+### Вернуть первый элемент массива данных. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#first)
+#### first
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()->last()
-
-);
+function first();
 ```
-### owner
+* return `object`
+### Вернуть последний элемент массива данных. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#last)
+#### last
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->owner()
-
-);
+function last();
 ```
-### region
+* return `object`
+### Получить описание компании-хозаина отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#owner)
+#### owner
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->region()
-
-);
+function owner();
 ```
-### city
+* return `object | null`
+### Получить описание области отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#region)
+#### region
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->city()
-
-);
+function region();
 ```
-### locality
+* return `object | null`
+### Получить описание населенного пункта отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#city)
+#### city
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->locality()
-
-);
+function city();
 ```
-### knot
+* return `object | null`
+### Получить описание района отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#locality)
+#### locality
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->direction()
-
-);
+function locality();
 ```
-### direction
+* return `object | null`
+### Получить связь с отделением. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#knot)
+#### knot
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->direction()
-
-);
+function knot();
 ```
-### depart
+* return `object | null`
+### Получить направление. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#direction)
+#### direction
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->depart()
-
-);
+function direction();
 ```
-### typeDepart
+* return `object | null`
+### Получить основные данные отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#depart)
+#### depart
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->typeDepart()
-
-);
+function depart();
 ```
-### areaRegion
+* return `object | null`
+### Получить описание типа отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#typedepart)
+#### typeDepart
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->areaRegion()
-
-);
+function typeDepart();
 ```
-### street
+* return `object | null`
+### Получить описание областного региона. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#arearegion)
+#### areaRegion
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->street()
-
-);
+function areaRegion();
 ```
-### counterpart
+* return `object | null`
+### Получить описание улиц отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#street)
+#### street
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('login')->equal('Ваш логин')->keySeller()->fields()->counterpart()
-
-);
+function street();
 ```
-### order
-#### Пример 1
+* return `object | null`
+### Получить информацию про продавца. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#counterpart)
+#### counterpart
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-$justin->setKey('Ваш ключ API');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа
-    ')->getStatusHistoryF()->fields()->order()
-    // $justin
-    //     ->name('orderNumber')
-    //     ->like('201810165')
-    //     ->name('TTN')
-    //     ->equal('75106031300725001')
-    //     ->getStatusHistoryF()
-    //     ->getRaw()
-
-);
+function counterpart();
 ```
-#### Пример 2
+* return `object | null`
+### Получить внутренний номер заказа в системе. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#order)
+#### order
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа
-    ')->getStatusHistory()->fields()->order()
-
-);
+function order();
 ```
-### statusOrder
+* return `object | null`
+### Получить внутренний номер статуса заказа в системе. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#statusorder)
+#### statusOrder
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа
-    ')->getStatusHistory()->fields()->statusOrder()
-
-);
+function statusOrder();
 ```
-### senderID
+* return `object | null`
+### Получить информацию про отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#senderid)
+#### senderID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-$justin->setKey('Ваш ключ API');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа
-    ')->getStatusHistoryF()->fields()->senderID()
-
-);
+function senderID();
 ```
-### getUUID()
-#### Пример 1
+* return `object | null`
+### Получить уникальный код. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getuuid)
+#### getUUID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-$justin->setKey('Ваш ключ API');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа
-    ')->getStatusHistoryF()->fields()->senderID()->getUUID()
-
-);
+function getUUID();
 ```
-#### Пример 2
+* return `string | array | null`
+### Получить код. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getcode)
+#### getCode
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()->getUUID()
-
-);
+function getCode();
 ```
-### getCode
-#### Пример 1
+* return `integer | array | null`
+### Получить описание. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getdescr)
+#### getDescr
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listCities()->fields()->getCode()
-
-);
+function getDescr();
 ```
-#### Пример 2
+* return `string | array | null`
+### Получить КОАТУУ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getscoatou)
+#### getSCOATOU
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()->getCode()
-
-);
+function getSCOATOU();
 ```
-### getDescr
+* return `string | array | null`
+### Получить КОАТУУ области. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getregionscoatou)
+#### getRegionSCOATOU
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listCities()->fields()->getDescr()
-
-);
-
+function getRegionSCOATOU();
 ```
-### getSCOATOU
-#### Пример 1
+* return `string | array | null`
+### Получить КОАТУУ города. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getcityscoatou)
+#### getCitySCOATOU
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listRegions()->fields()->getSCOATOU()
-
-);
+function getCitySCOATOU();
 ```
-#### Пример 2
+* return `string | array | null`
+### Получить КОАТУУ района. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getlocalityscoatou)
+#### getLocalitySCOATOU
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getSCOATOU('region')
-    // $justin->listDepartmentsLang()->fields()->getSCOATOU('city')
-    // $justin->listDepartmentsLang()->fields()->getSCOATOU('locality')
-    // $justin->listDepartmentsLang()->fields()->getSCOATOU('area')
-
-);
+function getLocalitySCOATOU();
 ```
-### getRegionSCOATOU
+* return `string | array | null`
+### Получить КОАТУУ областного района. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getarearegionscoatou)
+#### getAreaRegionSCOATOU
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getRegionSCOATOU()
-
-);
+function getAreaRegionSCOATOU();
 ```
-### getCitySCOATOU
+* return `string | array | null`
+### Получить тип. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#type)
+#### type
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getCitySCOATOU()
-
-);
+function type();
 ```
-### getLocalitySCOATOU
+* return `string | array | null`
+### Получить ИД филиала. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#branchid)
+#### branchID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getLocalitySCOATOU()
-
-);
+function branchID();
 ```
-### getAreaRegionSCOATOU
+* return `integer | array | null`
+### Получить адрес. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getaddress)
+#### getAddress
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getAreaRegionSCOATOU()
-
-);
+function getAddress();
 ```
-### getType
-#### Пример 1
+* return `string | null`
+### Получить местоположение отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getposition)
+#### getPosition
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->city()->getType()
-
-);
+function getPosition();
 ```
-#### Пример 2
+* return `array | null`
+### Получить максимальный вес отправлений для отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getweightlimit)
+#### getWeightLimit
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listCities()->fields()->owner()->geType()
-
-);
+function getWeightLimit();
 ```
-### branchID
+* return `integer | array | null`
+### Получить порядковый номер обхода отделений курьером. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getquerevisit)
+#### getQuereVisit
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->branchID()
-
-);
+function getQuereVisit();
 ```
-### getAddress
+* return `integer | array | null`
+### Получить тип отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getagent)
+#### getAgent
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getAddress()
-
-);
+function getAgent();
 ```
-### getPosition
+* return `boolean | array | null`
+* true = Отделение Justin; false = Отделение агента
+### Получить возможность оплаты картой на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getpaycard)
+#### getPayCard
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getPosition()
-
-);
+function getPayCard();
 ```
-### getWeightLimit
+* return `boolean | array | null`
+### Получить возможность оплати при получении отправления. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getacceptpay)
+#### getAcceptPay
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getWeightLimit()
-
-);
+function getAcceptPay();
 ```
-### getQuereVisit
+* return `boolean | array | null`
+### Получить наявность почтамати на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getpostmat)
+#### getPostmat
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getQuereVisit()
-
-);
+function getPostmat();
 ```
-### getAgent
+* return `boolena | array | null`
+### Получить номер отделения в качестве холдинга в системе организации. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getcodeholding)
+#### getCodeHolding
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getAgent()
-
-);
+function getCodeHolding();
 ```
-### getPayCard
+* return `string | array | null`
+### Получить ИД расписания отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getshedulerid)
+#### getShedulerID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getPayCard()
-
-);
+function getShedulerID();
 ```
-### getAcceptPay
+* return `string | array | null`
+### Получить идентификатор отделения в системе организации. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getid)
+#### getID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getAcceptPay()
-
-);
+function getID();
 ```
-### getPostmat
+* return `string | array | null`
+### Получить тип точки обработки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getenum)
+#### getEnum
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getPostmat()
-
-);
+function getEnum();
 ```
-### getCodeHolding
+* return `string | array | null` 
+### Получить значение. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getvalue)
+#### getValue
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getCodeHolding()
-
-);
+function getValue();
 ```
-### getShedulerID
+* return `integer | array | null`
+* -1 - Не определен; 0 – «РЦ»; 1 – «Склад»; 2 - «Отделение»
+### Получить номер отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getdepartnumber)
+#### getDepartNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getShedulerID()
-
-);
+function getDepartNumber();
 ```
-### getID
+* return `string | array | null`
+### Получить номер дома, где находится отделение. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#gethousenumber)
+#### getHouseNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->getID()
-
-);
+function getHouseNumber();
 ```
-### getEnum
+* return `string | array | null`
+### Получить логин. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getlogin)
+#### getLogin
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->typeDepart()->getEnum()
-
-);
+function getLogin();
 ```
-### getValue
+* return `string`
+### Получить дату и время текущего статуса заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getstatusdate)
+#### getStatusDate
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->typeDepart()->getValue()
-
-);
+function getStatusDate();
 ```
-### getDepartNumber
+* return `string | array | null`
+### Получить номер заказа в системе. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getordernumber)
+#### getOrderNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getDepartNumber()
-
-);
+function getOrderNumber();
 ```
-### getHouseNumber
+* return `string | array | null`
+### Получить номер клиента в системе. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getclientnumber)
+#### getClientNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->getHouseNumber()
-
-);
+function getClientNumber();
 ```
-### getLogin
+* return `string | array | null`
+### Получить номер ТТН. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getttn)
+#### getTTN
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('login')->equal('Ваш логин')->keySeller()->fields()->getLogin()
-
-);
+function getTTN();
 ```
-### getStatusDate
+* return `string | array | null`
+### Получить отделение доставки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getddepartment)
+#### getDDepartment
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getStatusDate()
-);
+function getDDepartment();
 ```
-### getOrderNumber
+* return `string | array | null`
+### Получить адрес отделения доставки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getadepartment)
+#### getADepartment
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getOrderNumber()
-);
+function getADepartment();
 ```
-### getClientNumber
+* return `string | array | null`
+### Получить номер нового ТТН. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#ttn)
+#### ttn
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getClientNumber()
-);
+function ttn();
 ```
-### getTTN
+* return `string | null`
+### Получить номер. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#number)
+#### number
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getTTN()
-);
+function number();
 ```
-### getDDepartment
+* return `string | null`
+### Получить номер заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#orderNumber)
+#### orderNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getDDepartment()
-);
+function orderNumber();
 ```
-### getADepartment
+* return `string | null`
+### Получить описание заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#orderDescr)
+#### orderDescr
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('orderNumber')->equal('ИД заказа')->getStatusHistory()->fields()->getADepartment()
-);
+function orderDescr();
+```
+* return `string | null`
+### Получить дату добавления статус. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#date)
+#### date
+```php
+function date();
+```
+* return `string | null`
+### Получить время добавления статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#time)
+#### time
+```php
+function time();
+```
+* return `string | null`
+### Получить дату и время добавления статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#dateAdded)
+#### dateAdded
+```php
+function dateAdded();
+```
+* return `string | null`
+### Получить текущий статус. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#status)
+#### status
+```php
+function status();
+```
+* return `string | null`
+### Получить номер отделения. Если отправление находится на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#deparNumber)
+#### deparNumber
+```php
+function deparNumber();
+```
+* return `string | null`
+### Получить адрес отделения. Если отправление находится на отделении. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#deparAddress) 
+#### deparAddress
+```php
+function deparAddress();
+```
+* return `string | null`
+### Получить адрес. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#address)
+#### address
+```php
+function address();
+```
+* return `string | null`
+### Получить название города. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#getLicality)
+#### getLicality
+```php
+function getLocality();
+```
+* return `string | null`
+### Получить тип отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#format)
+#### format
+```php
+function format();
 ```
-### ttn
+* return `string | null`
+### Получить описание графика отделения. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#scheduDescr)
+#### scheduDescription
 ```php
-include_once 'vendor/autoload.php';
+function scheduDescr();
+```
+* return `string | null`
+### Получить расстояние до отделения на карте (км). [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#distance)
+#### distance
+```php
+function distance();
+```
+* return `string | null`
+### Получить короткое название. [Перейти к примеру]()
+#### shortName
+```php
+function shortName();
+```
+* return `string | array | null`
+### Получить дату. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### data
+```php
+function data($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
 
-use Justin\Order;
+    0 = Массив данных
 
-$order = new Order('RU', true);
+    1 = 2019-04-05 00:00:00
 
-$order = ...
+    2 = 20190405 00:00:00
 
-print_r(
+    3 = 05-04-2019 00:00:00
 
-    $order->fields()->ttn()
+    4 = 05042019 00:00:00
 
-);
-```
-### number
+    5 = 00:00:00
+### Получить время начало рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### startWork
 ```php
-include_once 'vendor/autoload.php';
+function startWork($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
 
-use Justin\Order;
+    0 = Массив данных
 
-$order = new Order('RU', true);
+    1 = 2019-04-05 00:00:00
 
-$order = ...
+    2 = 20190405 00:00:00
 
-print_r(
+    3 = 05-04-2019 00:00:00
 
-    $order->fields()->number()
+    4 = 05042019 00:00:00
 
-);
-```
-### orderNumber
+    5 = 00:00:00
+### Получить время окончания рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### endWork()
 ```php
-include_once 'vendor/autoload.php';
+function endWork($parse = false, $timestamp = true, $type = 0);
+```
+* return `string | array | null`
+* `$parse`: Вернуть время в нормальном формате. По умолчанию: false
+* `$timestamp`: Вернуть время в формате timestamp. По умолчанию: true
+* `$type`: Типы формата. По умолчанию: 0
 
-use Justin\Justin;
+    0 = Массив данных
 
-$justin = new Justin('RU', true);
+    1 = 2019-04-05 00:00:00
 
-print_r(
+    2 = 20190405 00:00:00
 
-    $justin->currentStatus('ИД заказа')->fields()->orderNumber()
+    3 = 05-04-2019 00:00:00
 
-);
+    4 = 05042019 00:00:00
+
+    5 = 00:00:00
+### Получить статус рабочего дня. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#data)
+#### workDay
+```php
+function workDay();
 ```
-### orderDescr
+* return `boolean | array | null`
+### Получить номер заказа PMS системы. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberEN
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->orderDescr()
-
-);
+function numberEN();
 ```
-### date
+* return `string | array | null`
+### Получить номер заказа с системы продавца. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberKIS
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->date()
-
-);
+function numberKIS();
 ```
-### time
+* return `string | array | null`
+### Получить номер ТТН заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### numberTTN
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->time()
-
-);
+function numberTTN();
 ```
-### dateAdded
+* return `string | array | null`
+### Получить отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### sender
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->dateAdded()
-
-);
+function sender();
 ```
-### status
+* return `string | array | null`
+### Получить получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### receiver
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->status()
-
-);
+function receiver();
 ```
-### deparNumber
+* return `string | array | null`
+### Получить телефон отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### phoneSender
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->deparNumber()
-
-);
+function phoneSender();
 ```
-### deparAddress
+* return `string | array | null`
+### Получить телефон получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### phoneReceiver
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->deparAddress()
-
-);
+function phoneReceiver();
 ```
-### address
+* return `string | array | null`
+### Получить дату статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### dateStatus
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->address()
-
-);
+function dateStatus();
 ```
-### getLocality
+* return `string | array | null`
+### Получить UUID статуса. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#numberen)
+#### statusUUID
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->getLocality()
-
-);
+function statusUUID();
 ```
-### format
+* return `string | array | null`
+### Получить ID города отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### senderCity
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->format()
-
-);
+function senderCity();
 ```
-### scheduDescr
+* return `string | null`
+### Получить Название / ФИО отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity) 
+#### senderCompany
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->scheduDescr()
-
-);
+function senderCompany();
 ```
-### distance
+* return `string | null`
+### Получить адрес забора заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### addressPickup
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getNeartDepartment('Київ,Шевченка,30')->fields()->distance()
-
-);
+function addressPickup();
 ```
-### data
+* return `string | null`
+### Получить статус забора. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### requirePickup
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-        $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->data()
-        // $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->startWork()
-        // $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->workDay()
-
-);
-
+function requirePickup();
 ```
-### numberEN
+* return `boolean | null`
+### Получить номер отделения отправителя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### senderBranch
 ```php
-use Justin\Justin;
-
-include_once 'vendor/autoload.php';
-
-$justin = new Justin('RU', true);
-
-$justin->setKey('Ваш ключ');
-
-print_r(
-
-    $justin->listOrders('20190410')->fields()->numberEN()
-    // $justin->listOrders('20190410')->fields()->numberKIS()
-    // $justin->listOrders('20190410')->fields()->numberTTN()
-    // $justin->listOrders('20190410')->fields()->sender()
-    // $justin->listOrders('20190410')->fields()->receiver()
-    // $justin->listOrders('20190410')->fields()->phoneSender()
-    // $justin->listOrders('20190410')->fields()->phoneReceiver()
-    // $justin->listOrders('20190410')->fields()->dateStatus()
-    // $justin->listOrders('20190410')->fields()->statusUUID()
-);
-
+function senderBranch();
 ```
-### senderCity
+* return `string | null`
+### Получить ФИО получателя. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### receiverContact
 ```php
-use Justin\Justin;
-
-include_once 'vendor/autoload.php';
-
-$justin = new Justin('RU', true);
-
-$justin->setKey('Ваш ключ');
-
-print_r(
-
-    $justin->orderInfo('5093')->fields()->senderCity()
-    // $justin->orderInfo('5093')->fields()->senderCompany()
-    // $justin->orderInfo('5093')->fields()->addressPickup()
-    // $justin->orderInfo('5093')->fields()->requirePickup()
-    // $justin->orderInfo('5093')->fields()->senderBranch()
-    // $justin->orderInfo('5093')->fields()->receiverContact()
-    // $justin->orderInfo('5093')->fields()->countPlace()
-    // $justin->orderInfo('5093')->fields()->volume()
-    // $justin->orderInfo('5093')->fields()->weight()
-    // $justin->orderInfo('5093')->fields()->costDeclared()
-    // $justin->orderInfo('5093')->fields()->deliveryAmount()
-    // $justin->orderInfo('5093')->fields()->redeliveryAmount()
-    // $justin->orderInfo('5093')->fields()->orderAmount()
-    // $justin->orderInfo('5093')->fields()->redeliveryPay()
-    // $justin->orderInfo('5093')->fields()->redeliveryPayer()
-    // $justin->orderInfo('5093')->fields()->deliveryPay()
-    // $justin->orderInfo('5093')->fields()->deliveryPayer()
-    // $justin->orderInfo('5093')->fields()->orderPay()
-    // $justin->orderInfo('5093')->fields()->deliveryType()
-    // $justin->orderInfo('5093')->fields()->codType()
-    // $justin->orderInfo('5093')->fields()->cardNumber()
-    // $justin->orderInfo('5093')->fields()->cargoList()->marking()
-    // $justin->orderInfo('5093')->fields()->cargoList()->width()
-    // $justin->orderInfo('5093')->fields()->cargoList()->height()
-    // $justin->orderInfo('5093')->fields()->cargoList()->depth()
-    // $justin->orderInfo('5093')->fields()->addDescription()
-
-);
-
+function receiverContact();
 ```
-### description
+* return `string | null`
+### Получить количество грузовых мест. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### countPlace
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->branchTypes()->fields()->description()
-
-);
-
+function countPlace();
 ```
-
-# Filter
-
-### filter
+* return `string | null`
+### Получить объем в м3. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### volume
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->filter(
-
-        [
-
-            'name'       => 'descr',
-
-            'comparison' => 'equal',
-
-            'leftValue'  => 'Одесская',
-
-        ]
-
-    )->listRegions()->getRaw()
-
-);
+function volume();
 ```
-### limit
+* return `string | null`
+### Получить вес в кг. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### weight
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->limit(1)->listRegions()->getRaw()
-
-);
+function weight();
 ```
-### name
+* return `string | null`
+### Получить задекларированную стоимость заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### costDeclared
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('descr')->leftValue('Одесская')->equal()->listRegions()->getRaw()
-
-);
-
+function costDeclared();
 ```
-### equal
+* return `string | null`
+### Получить стоимость доставки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryAmount
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('descr')->equal('Одесская')->listRegions()->getRaw()
-
-);
-
+function deliveryAmount();
 ```
-### not
+* return `string | null`
+### Получить комиссию за достаку заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryAmount
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('descr')->not('Одесская')->listRegions()->getRaw()
-
-);
-
+function redeliveryAmount();
 ```
-### less
+* return `string | null`
+### Получить сумму за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### orderAmount
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->less('000000008')->listRegions()->getRaw()
-
-);
-
+function orderAmount();
 ```
-### more
+* return `string | null`
+### Получить статус оплаты комиссии за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryPay
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->more('000000008')->listRegions()->getRaw()
-
-);
-
+function redeliveryPay();
 ```
-### in
+* return `boolean | null`
+### Получить плательщика комиссии. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### redeliveryPayer
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->in(['000000008', '000000009'])->listRegions()->getRaw()
-
-);
-
+function redeliveryPayer();
 ```
-### between
+* return `integer | null`
+### Получить статус оплаты за доставку заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryPay
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->between(['000000008', '000000010'])->listRegions()->getRaw()
-
-);
+function deliveryPay();
 ```
-### notIn
+* return `boolean | null`
+### Получить плательщика доставки заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryPayer
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->notIn(['000000008', '000000010'])->listRegions()->getRaw()
-
-);
-
+function deliveryPayer();
 ```
-### lessEqual
+* return `integer | null`
+### Получить статус оплаты за заказ. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### orderPay
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->lessEqual('000000010')->listRegions()->getRaw()
-
-);
-
+function orderPay();
 ```
-### moreEqual
+* return `string | null`
+### Получить тип заказа. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### deliveryType
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('code')->moreEqual('000000010')->listRegions()->getRaw()
-
-);
-
+function deliveryType();
 ```
-### like
+* return `integer | null`
+### Получить тип выдачи COD. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### codType
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->name('descr')->like('Одес')->listRegions()->getRaw()
-
-);
-
+function codType();
 ```
-
-# Order 
-
-#### Пример 1
-
+* return `integer | null`
+### Получить номер карты для COD. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### cardNumber
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$order = new Justin('RU', true);
-
-$order->setKey('Ваш ключ API');
-
-$newOrder = $order
-    ->setNumber('52525')
-    ->setDate()
-    ->senderCityID(
-
-        '32b69b95-9018-11e8-80c1-525400fb7782'
-
-    )
-    ->sender('ТОП ПРОДАЦЕЦ')
-    ->senderContact('Иванов Иван')
-    ->senderPhone('380524152299')
-    ->addressReceipt('ул. Груша. 7')
-    ->requirePickup(true)
-    ->senderBranchID(
-
-        '2100102032'
-
-    )
-    ->receiver('ТОВ Укрпочта')
-    ->receiverContact('Петр 1')
-    ->receiverPhone('380425831259')
-    ->countPlace(1)
-    ->receiverBranchID(
-
-        '2100108028'
-
-    )
-    ->volume('0.02')
-    ->weight('100')
-    ->costDeclared(1500)
-    ->deliveryAmount(0)
-    ->redeliveryAmount(1500)
-    ->orderAmount(1500)
-    ->redeliveryPay(true)
-    ->redeliveryPayer(1)
-    ->deliveryPay(true)
-    ->deliveryPayer(1)
-    ->requireDelivery(false)
-    ->orderPay(true)
-    ->comment('Тест заказ')
-    ->createOrder();
-
-print_r(
-
-    $newOrder->fields()->number()
-    // $newOrder->fields()->ttn()
-    // $newOrder->getData()
-    // $newOrder->getResult()
-    // $newOrder->getRaw()
-
-);
-
+function cardNumber();
 ```
-
-#### Пример 2
-
+* return `string | null`
+### Получить описание. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#description)
+#### description
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$order = new Justin('RU', true);
-
-$order->setKey('Ваш ключ API');
-
-$newOrder = $order->createOrder(
-
-    [
-        'number'                         => '123456',
-
-        'date'                           => '20171221',
-
-        'sender_city_id'                 => '32b69b95-9018-11e8-80c1-525400fb7782',
-
-        'sender_company'                 => 'УА ТОВ',
-
-        'sender_contact'                 => 'Петрова Ирина',
-
-        'sender_phone'                   => '+380991112233',
-
-        'sender_pick_up_address'         => 'Степана Бандери, No 6',
-
-        'pick_up_is_required'            => true,
-
-        'sender_branch'                  => '2100102032',
-
-        'receiver'                       => 'Петров Сергей',
-
-        'receiver_contact'               => '',
-
-        'receiver_phone'                 => 'Петров Сергей',
-
-        'count_cargo_places'             => 2,
-
-        'branch'                         => '2100108028',
-
-        'weight'                         => 0.1,
-
-        'volume'                         => 0.02,
-
-        'declared_cost'                  => 1500,
-
-        'delivery_amount'                => 0,
-
-        'redelivery_amount'              => 1500,
-
-        'order_amount'                   => 1500,
-
-        'redelivery_payment_is_required' => true,
-
-        'redelivery_payment_payer'       => 1,
-
-        'delivery_payment_is_required'   => true,
-
-        'delivery_payment_payer'         => 1,
-
-        'delivery_is_required'           => false,
-
-        'order_payment_is_required'      => true,
-
-        'add_description'                => 'Тест API'
-    ]
-
-);
-
-print_r(
-
-    $newOrder->fields()->number()
-    // $newOrder->fields()->ttn()
-    // $newOrder->getData()
-    // $newOrder->getResult()
-    // $newOrder->getRaw()
-
-);
+function description();
 ```
-
-#### Пример 3 (Добавление груза в массив данных грузовых мест)
+* return `string | null`
+### Получить добавленое описание. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity) 
+#### addDescription
 ```php
-
-$order = new Justin('RU', true);
-
-$cargoList = $order
-        ->cargoMarking('1')
-        ->cargoWeight('1')
-        ->cargoWidth('10')
-        ->cargoHeight('15')
-        ->cargoDepth('20')
-        ->addCargo();
-
-$order->cargoList()->createOrder();
-
+function addDescription();
 ```
-
-# Exceptions
-
+* return `string | null`
+### Получить код маркировки. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### marking
 ```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-use Justin\Exceptions\JustinApiException;
-use Justin\Exceptions\JustinDataException;
-use Justin\Exceptions\JustinFileException;
-use Justin\Exceptions\JustinHttpException;
-use Justin\Exceptions\JustinResponseException;
-use Justin\Exceptions\JustinAuthException;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-try {
-
-    $justin->name('code')->equal('25')->listRegions()
-
-} catch (JustinApiException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-
-} catch (JustinDataException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-
-} catch (JustinResponseException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-    echo "\n";
-    print_r(
-
-        $exception->getRequest()
-
-    );
-
-} catch (JustinHttpException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-
-} catch (JustinFileException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-
-} catch (JustinAuthException $exception) {
-
-    print_r(
-
-        $exception->getResponse()
-
-    );
-
-}
-
+function marking();
+```
+* return `string | array | null`
+### Получить ширину. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### width
+```php
+function width();
+```
+* return `string | array | null`
+### Получить высоту. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### height
+```php
+function height();
+```
+* return ``
+### Получить глубину, см. [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#sendercity)
+#### depth
+```php
+function depth();
 ```
+* return `string | array | null`
