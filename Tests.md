@@ -10,8 +10,8 @@ key=Ваш ключ API login=Ваш логин password=Ваш пароль num
 * `key`: Ключ API.
 * `login`: Логин API.
 * `password`: Пароль API.
-* `number`: Номер заказа
-* `period`: Период готовых заказов
+* `number`: Номер заказа.
+* `period`: Период готовых заказов.
 
 ## Пример удачного прохождение тестов
 ![tests](https://github.com/martinjack/justin/blob/master/doc/test.png?raw=true)
