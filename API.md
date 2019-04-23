@@ -11,6 +11,7 @@
 * [setKey](https://github.com/martinjack/justin/wiki/API#setkey)
 * [setLogin](https://github.com/martinjack/justin/wiki/API#setlogin)
 * [setPassword](https://github.com/martinjack/justin/wiki/API#setpassword)
+* [setAddressApi](https://github.com/martinjack/justin/wiki/API#setaddressapi)
 * [listRegions](https://github.com/martinjack/justin/wiki/API#listregions)
 * [listAreasRegion](https://github.com/martinjack/justin/wiki/API#listareasregions)
 * [listCities](https://github.com/martinjack/justin/wiki/API#listcities)
@@ -94,6 +95,13 @@ function setPassword($password);
 ```
 * return `object`
 * `$password`: Пароль API.
+### Передать новый адрес сервера API.
+#### setAddressApi
+```php
+function setAddressApi($address_api);
+```
+* return `object`
+* `$address_api`: Адрес сервера API.
 ### Получить список областей.
 #### listRegions
 ```php
