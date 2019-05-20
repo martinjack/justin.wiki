@@ -14,4 +14,4 @@ key=Ваш ключ API login=Ваш логин password=Ваш пароль num
 * `period`: Период готовых заказов.
 
 ## Пример удачного прохождение тестов
-![tests](https://github.com/martinjack/justin/blob/master/doc/test.png?raw=true)
+![tests](https://github.com/martinjack/justin/blob/master/doc/test-1.5.1.png?raw=true)
