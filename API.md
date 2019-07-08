@@ -4,7 +4,7 @@
 
 ## Методы
 * [__construct](https://github.com/martinjack/justin/wiki/API#__construct)
-* [currentStatus](https://github.com/martinjack/justin/wiki/API#currentStatus)
+* [setSandbox](https://github.com/martinjack/justin/wiki/API#setSandbox)
 * [setLanguage](https://github.com/martinjack/justin/wiki/API#setlanguage)
 * [setAuthLogin](https://github.com/martinjack/justin/wiki/API#setauthlogin)
 * [setAuthPassword](https://github.com/martinjack/justin/wiki/API#setauthpassword)
@@ -266,20 +266,3 @@ function orderInfo($number, $version = 'v1');
 * `$number`: Номер заказа
 * `$version`: Версия API. По умолчанию: v1
 ### Создать новый стикер в формате PDF.
-#### createSticker
-```php
-function createSticker($orderNumber, $show = false, $path = null, $type = 0, $version = 'v1');
-```
-* return `boolean`: Статус сохранения PDF
-* `$orderNumber`: Номер заказа
-* `$show`: Вывод PDF содержимого на страницу
-* `$path`: Путь сохранения PDF файла
-* `$type`: Тип стикера
-
-  0 = Стикер имеет название или ФИО отправителя и получателя.
-
-  1 = Стикер имеет имена отправителя и получателя.
-
-  2 = Стикер имеет адрес получателя, если была оформлена доставка за адресом.
-
-* `version`: Версия API. По умолчанию: v1
