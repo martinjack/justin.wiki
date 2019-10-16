@@ -28,6 +28,8 @@
 * [listStatuses](https://github.com/martinjack/justin/wiki/API#liststatuses)
 * [keySeller](https://github.com/martinjack/justin/wiki/API#keyseller)
 * [trackingHistory](https://github.com/martinjack/justin/wiki/API#currentStatus)
+* [localities](https://github.com/martinjack/justin/wiki/API#localities)
+* [services](https://github.com/martinjack/justin/wiki/API#services)
 * [getStatusHistory](https://github.com/martinjack/justin/wiki/API#getstatushistory)
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
 * [listOrders](https://github.com/martinjack/justin/wiki/API#listorders)
@@ -232,6 +234,19 @@ function trackingHistory($number);
 ```
 * return `object`
 * `$number`: Номер заказа
+### Получить населенные пункты
+#### localities
+```php
+function localities($action = '');
+```
+* return `object`
+* `$action`: all - получить весь список, activity - получить список активных
+### Получить информацию о доступных сервисах
+#### services
+```php
+function services();
+```
+* return `object`
 ### Получить список статусов заказа. Старый метод.
 #### getStatusHistory
 ```php
@@ -266,3 +281,20 @@ function orderInfo($number, $version = 'v1');
 * `$number`: Номер заказа
 * `$version`: Версия API. По умолчанию: v1
 ### Создать новый стикер в формате PDF.
+#### createSticker
+```php
+function createSticker($orderNumber, $show = false, $path = null, $type = 0, $version = 'v1');
+```
+* return `boolean`: Статус сохранения PDF
+* `$orderNumber`: Номер заказа
+* `$show`: Вывод PDF содержимого на страницу
+* `$path`: Путь сохранения PDF файла
+* `$type`: Тип стикера
+
+  0 = Стикер имеет название или ФИО отправителя и получателя.
+
+  1 = Стикер имеет имена отправителя и получателя.
+
+  2 = Стикер имеет адрес получателя, если была оформлена доставка за адресом.
+
+* `version`: Версия API. По умолчанию: v1
