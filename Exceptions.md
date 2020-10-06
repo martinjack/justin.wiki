@@ -4,7 +4,7 @@
 
 ## [Перейти к примеру](https://github.com/martinjack/justin/wiki/Examples#exceptions)
 
-### Основой класс исключения
+### Основной класс исключения
 ##### JustinResponseException
 * return `exception`
 ### Проблемы c API
