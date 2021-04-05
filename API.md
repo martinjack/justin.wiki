@@ -18,8 +18,6 @@
 * [listCityRegion](https://github.com/martinjack/justin/wiki/API#listcityregion)
 * [listStreetsCity](https://github.com/martinjack/justin/wiki/API#liststreetscity)
 * [branchTypes](https://github.com/martinjack/justin/wiki/API#branchtypes)
-* [getBranch](https://github.com/martinjack/justin/wiki/API#getBranch)
-* [listDepartments](https://github.com/martinjack/justin/wiki/API#listdepartments)
 * [listDepartmentsLang](https://github.com/martinjack/justin/wiki/API#listdepartmentslang)
 * [branchSchedule](https://github.com/martinjack/justin/wiki/API#branchschedule)
 * [getNeartDepartment](https://github.com/martinjack/justin/wiki/API#getNeartDepartment)
@@ -27,10 +25,6 @@
 * [cancelOrder](https://github.com/martinjack/justin/wiki/API#cancelOrder)
 * [listStatuses](https://github.com/martinjack/justin/wiki/API#liststatuses)
 * [keySeller](https://github.com/martinjack/justin/wiki/API#keyseller)
-* [trackingHistory](https://github.com/martinjack/justin/wiki/API#currentStatus)
-* [localities](https://github.com/martinjack/justin/wiki/API#localities)
-* [services](https://github.com/martinjack/justin/wiki/API#services)
-* [getStatusHistory](https://github.com/martinjack/justin/wiki/API#getstatushistory)
 * [getStatusHistoryF](https://github.com/martinjack/justin/wiki/API#getstatushistoryf)
 * [listOrders](https://github.com/martinjack/justin/wiki/API#listorders)
 * [orderInfo](https://github.com/martinjack/justin/wiki/API#orderinfo)
@@ -151,21 +145,6 @@ function branchTypes($limit = 0);
 ```
 * return `object`
 * `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
-### Получить информацию про отделение.
-#### getBranch
-```php
-function getBranch($id)
-```
-* return `object`
-* `$id`: ИД отделения
-### Получить список отделений. Старый метод.
-#### listDepartments
-```php
-function listDepartments($filter = [], $limit = 0);
-```
-* return `object`
-* `$filter`: Фильтр для более точного поиска. По умолчанию: пустой
-* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ### Получить список отделений.
 #### listDepartmentsLang
 ```php
@@ -220,41 +199,6 @@ function keySeller($filter = []);
 ```
 * return `object`
 * `$filter`: Поиск senderID по login пользователя. По умолчанию: пустой
-### Получить текущий статус заказа.
-#### currentStatus
-```php
-function currentStatus($number);
-```
-* return `OBJECT`
-* `$number`: Номер заказа
-### Получить историю движения отправления. 
-#### trackingHistory
-```php
-function trackingHistory($number);
-```
-* return `object`
-* `$number`: Номер заказа
-### Получить населенные пункты
-#### localities
-```php
-function localities($action = '');
-```
-* return `object`
-* `$action`: all - получить весь список, activity - получить список активных
-### Получить информацию о доступных сервисах
-#### services
-```php
-function services();
-```
-* return `object`
-### Получить список статусов заказа. Старый метод.
-#### getStatusHistory
-```php
-function getStatusHistory($filter = [], $limit = 0);
-```
-* return `object`
-* `$filter`: Фильтр поиска по полю orderNumber историй заказа. По умолчанию: пустой
-* `$limit`: Количество первых записей, что будет показано. По умолчанию: 0 записей
 ### Получить список статусов заказа.
 #### getStatusHistoryF
 ```php
