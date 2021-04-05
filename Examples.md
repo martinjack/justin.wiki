@@ -181,118 +181,6 @@ print_r(
 
 );
 ```
-### owner
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->owner()
-
-);
-```
-### region
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->region()
-
-);
-```
-### city
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->city()
-
-);
-```
-### locality
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->locality()
-
-);
-```
-### knot
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->direction()
-
-);
-```
-### direction
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartments()->fields()->direction()
-
-);
-```
-### depart
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
-
-print_r(
-
-    $justin->listDepartmentsLang()->fields()->depart()
-
-);
-```
 ### typeDepart
 ```php
 include_once 'vendor/autoload.php';
@@ -656,7 +544,7 @@ print_r(
 
 );
 ```
-### getBranchID
+### branchID
 ```php
 include_once 'vendor/autoload.php';
 
@@ -668,7 +556,7 @@ $justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
-    $justin->listDepartments()->fields()->getBranchID()
+    $justin->listDepartments()->fields()->branchID()
 
 );
 ```
@@ -1050,7 +938,7 @@ print_r(
 
 );
 ```
-### orderNumber
+### data
 ```php
 include_once 'vendor/autoload.php';
 
@@ -1058,41 +946,84 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
+
 print_r(
 
-    $justin->currentStatus('ИД заказа')->fields()->orderNumber()
+        $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->data()
+        // $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->startWork()
+        // $justin->name('Depart')->equal('1a4df005-5d8d-11e8-80be-525400fb7782')->branchSchedule()->fields()->workDay()
 
 );
+
 ```
-### orderDescr
+### numberEN
 ```php
-include_once 'vendor/autoload.php';
-
 use Justin\Justin;
+
+include_once 'vendor/autoload.php';
 
 $justin = new Justin('RU', true);
 
+$justin->setKey('Ваш ключ');
+
 print_r(
 
-    $justin->currentStatus('ИД заказа')->fields()->orderDescr()
-
+    $justin->listOrders('20190410')->fields()->numberEN()
+    // $justin->listOrders('20190410')->fields()->numberKIS()
+    // $justin->listOrders('20190410')->fields()->numberTTN()
+    // $justin->listOrders('20190410')->fields()->sender()
+    // $justin->listOrders('20190410')->fields()->receiver()
+    // $justin->listOrders('20190410')->fields()->phoneSender()
+    // $justin->listOrders('20190410')->fields()->phoneReceiver()
+    // $justin->listOrders('20190410')->fields()->dateStatus()
+    // $justin->listOrders('20190410')->fields()->statusUUID()
 );
+
 ```
-### date
+### senderCity
 ```php
-include_once 'vendor/autoload.php';
-
 use Justin\Justin;
+
+include_once 'vendor/autoload.php';
 
 $justin = new Justin('RU', true);
 
+$justin->setKey('Ваш ключ');
+
 print_r(
 
-    $justin->currentStatus('ИД заказа')->fields()->date()
+    $justin->orderInfo('5093')->fields()->senderCity()
+    // $justin->orderInfo('5093')->fields()->senderCompany()
+    // $justin->orderInfo('5093')->fields()->addressPickup()
+    // $justin->orderInfo('5093')->fields()->requirePickup()
+    // $justin->orderInfo('5093')->fields()->senderBranch()
+    // $justin->orderInfo('5093')->fields()->receiverContact()
+    // $justin->orderInfo('5093')->fields()->countPlace()
+    // $justin->orderInfo('5093')->fields()->volume()
+    // $justin->orderInfo('5093')->fields()->weight()
+    // $justin->orderInfo('5093')->fields()->costDeclared()
+    // $justin->orderInfo('5093')->fields()->deliveryAmount()
+    // $justin->orderInfo('5093')->fields()->redeliveryAmount()
+    // $justin->orderInfo('5093')->fields()->orderAmount()
+    // $justin->orderInfo('5093')->fields()->redeliveryPay()
+    // $justin->orderInfo('5093')->fields()->redeliveryPayer()
+    // $justin->orderInfo('5093')->fields()->deliveryPay()
+    // $justin->orderInfo('5093')->fields()->deliveryPayer()
+    // $justin->orderInfo('5093')->fields()->orderPay()
+    // $justin->orderInfo('5093')->fields()->deliveryType()
+    // $justin->orderInfo('5093')->fields()->codType()
+    // $justin->orderInfo('5093')->fields()->cardNumber()
+    // $justin->orderInfo('5093')->fields()->cargoList()->marking()
+    // $justin->orderInfo('5093')->fields()->cargoList()->width()
+    // $justin->orderInfo('5093')->fields()->cargoList()->height()
+    // $justin->orderInfo('5093')->fields()->cargoList()->depth()
+    // $justin->orderInfo('5093')->fields()->addDescription()
 
 );
+
 ```
-### time
+### description
 ```php
 include_once 'vendor/autoload.php';
 
@@ -1100,138 +1031,14 @@ use Justin\Justin;
 
 $justin = new Justin('RU', true);
 
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->time()
-
-);
-```
-### dateAdded
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
+$justin->setLogin('Ваш логин')->setPassword('Ваш пароль');
 
 print_r(
 
-    $justin->currentStatus('ИД заказа')->fields()->dateAdded()
+    $justin->branchTypes()->fields()->description()
 
 );
-```
-### status
-```php
-include_once 'vendor/autoload.php';
 
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->status()
-
-);
-```
-### deparNumber
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->deparNumber()
-
-);
-```
-### deparAddress
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->currentStatus('ИД заказа')->fields()->deparAddress()
-
-);
-```
-### address
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->address()
-
-);
-```
-### getLocality
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->getLocality()
-
-);
-```
-### format
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->format()
-
-);
-```
-### scheduDescr
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getBranch('220')->fields()->scheduDescr()
-
-);
-```
-### distance
-```php
-include_once 'vendor/autoload.php';
-
-use Justin\Justin;
-
-$justin = new Justin('RU', true);
-
-print_r(
-
-    $justin->getNeartDepartment('Київ,Шевченка,30')->fields()->distance()
-
-);
 ```
 
 # Filter
@@ -1631,7 +1438,6 @@ $cargoList = $order
 
 $order->cargoList()->createOrder();
 
-
 ```
 
 # Exceptions
@@ -1710,6 +1516,5 @@ try {
     );
 
 }
-
 
 ```
